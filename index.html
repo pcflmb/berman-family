@@ -1,380 +1,2674 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berman Family — 2026 Holiday &amp; Year in Photos</title>
+  <meta name="description" content="Season's greetings and favorite family photos from 2026 at berman.family." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-    <title>Brendan & Lauren | 2024 Year in Review</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="2023 year in review website for Brendan & Lauren Berman"
-    />
-    <meta name="author" content="Brendan & Lauren Berman" />
+  <style>
+    /* =========================================================================
+       BERMAN.FAMILY — 2026 HOLIDAY EDITION
+       Heirloom Winter Editorial Theme (Zero External JS Dependencies)
+       ========================================================================= */
+    :root {
+      --bg: #faf6f0;
+      --bg-warm: #f3ece1;
+      --surface: #fffdf9;
+      --surface-tint: #f8f2e8;
+      --border: #e6dccd;
+      --border-strong: #d4c4ae;
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="194x194"
-      href="/favicon-194x194.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="192x192"
-      href="/android-chrome-192x192.png"
-    />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-    <link rel="manifest" href="/site.webmanifest" />
-    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5" />
-    <meta name="msapplication-TileColor" content="#2b5797" />
-    <meta name="theme-color" content="#ffffff" />
+      --forest: #1e3a2f;
+      --forest-mid: #2c5243;
+      --forest-deep: #101e18;
+      --cranberry: #8f2d2d;
+      --cranberry-soft: #f7ebeb;
+      --gold: #b88a44;
+      --gold-soft: #f5ebd8;
 
-    <link href="dist/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="dist/simpleLightbox.min.css" />
+      --ink: #25211d;
+      --ink-soft: #4d463f;
+      --muted: #766c61;
 
-    <style>
-      .bd-placeholder-img {
-        font-size: 1.125rem;
-        text-anchor: middle;
-        -webkit-user-select: none;
-        -moz-user-select: none;
-        user-select: none;
+      --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 4px 16px rgba(30, 58, 47, 0.06);
+      --shadow-md: 0 14px 36px rgba(30, 58, 47, 0.09);
+      --shadow-lg: 0 24px 60px rgba(16, 30, 24, 0.16);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      background:
+        radial-gradient(1200px 600px at 15% -5%, rgba(184, 138, 68, 0.08), transparent 60%),
+        radial-gradient(900px 540px at 88% 8%, rgba(30, 58, 47, 0.06), transparent 60%),
+        var(--bg);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body.viewer-open {
+      overflow: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Subtle Snowfall Canvas */
+    #snow-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 40;
+      opacity: 0.72;
+      transition: opacity 0.45s ease;
+    }
+
+    #snow-canvas.hidden {
+      opacity: 0;
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* =========================================================================
+       HEADER / NAVIGATION
+       ========================================================================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(250, 246, 240, 0.86);
+      border-bottom: 1px solid rgba(230, 220, 205, 0.85);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 70px;
+    }
+
+    .brand-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: var(--forest);
+    }
+
+    .brand-icon {
+      width: 26px;
+      height: 26px;
+      color: var(--forest);
+      flex-shrink: 0;
+    }
+
+    .year-dropdown {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .brand-year {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cranberry);
+      background: var(--cranberry-soft);
+      border: 1px solid rgba(143, 45, 45, 0.28);
+      padding: 5px 10px 5px 12px;
+      border-radius: 999px;
+      box-shadow: 0 1px 3px rgba(143, 45, 45, 0.08);
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease), box-shadow 0.2s ease;
+    }
+
+    .brand-year:hover {
+      background: #f0dada;
+      border-color: var(--cranberry);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(143, 45, 45, 0.16);
+    }
+
+    .brand-year[aria-expanded="true"] {
+      background: var(--cranberry);
+      border-color: var(--cranberry);
+      color: #fffdf9;
+      box-shadow: 0 6px 16px rgba(143, 45, 45, 0.22);
+    }
+
+    .year-chevron {
+      width: 13px;
+      height: 13px;
+      flex-shrink: 0;
+      transition: transform 0.22s var(--ease);
+    }
+
+    .brand-year[aria-expanded="true"] .year-chevron {
+      transform: rotate(180deg);
+    }
+
+    .year-menu {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      min-width: 156px;
+      padding: 6px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 16px 38px rgba(16, 30, 24, 0.16);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-6px);
+      transition: opacity 0.2s ease, transform 0.2s var(--ease), visibility 0.2s ease;
+      z-index: 80;
+    }
+
+    .year-dropdown.open .year-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .year-menu-label {
+      padding: 6px 10px 4px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .year-menu-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 10px;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--forest);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .year-menu-link:hover,
+    .year-menu-link:focus-visible {
+      background: var(--surface-tint);
+      color: var(--cranberry);
+      outline: none;
+    }
+
+    .year-menu-link svg {
+      width: 13px;
+      height: 13px;
+      opacity: 0;
+      transform: translateX(-3px);
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+
+    .year-menu-link:hover svg,
+    .year-menu-link:focus-visible svg {
+      opacity: 0.85;
+      transform: translateX(0);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #snow-toggle-btn[hidden] {
+      display: none;
+    }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--forest);
+      transition: transform 0.2s var(--ease), background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .pill-btn:hover {
+      background: var(--surface-tint);
+      border-color: var(--gold);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pill-btn.active {
+      background: var(--forest);
+      border-color: var(--forest);
+      color: #fffdf9;
+    }
+
+    .pill-btn.primary {
+      background: var(--forest);
+      border-color: var(--forest);
+      color: #fffdf9;
+    }
+
+    .pill-btn.primary:hover {
+      background: var(--forest-mid);
+      border-color: var(--forest-mid);
+    }
+
+    /* =========================================================================
+       HERO SECTION
+       ========================================================================= */
+    .hero {
+      padding: 44px 0 28px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cranberry);
+      margin-bottom: 14px;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      display: inline-block;
+      width: 22px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    .hero-title {
+      margin: 0 0 14px;
+      font-family: var(--font-serif);
+      font-size: clamp(2.65rem, 5vw, 4.15rem);
+      font-weight: 600;
+      line-height: 1.04;
+      letter-spacing: -0.015em;
+      color: var(--forest);
+    }
+
+    .hero-title em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--cranberry);
+    }
+
+    .hero-subtitle {
+      margin: 0 auto;
+      font-size: 1.05rem;
+      color: var(--ink-soft);
+      max-width: 56ch;
+    }
+
+    /* =========================================================================
+       PHOTO SETS SECTION
+       ========================================================================= */
+    .sets-section {
+      padding: 8px 0 40px;
+    }
+
+    /* =========================================================================
+       PHOTO SET CARDS GRID
+       ========================================================================= */
+    .sets-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    /* Feature the first (Holiday) set slightly wider on desktop when showing all */
+    .sets-grid.featured-first .set-card:first-child {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      align-items: stretch;
+    }
+
+    .set-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.3s ease;
+    }
+
+    .set-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(184, 138, 68, 0.7);
+    }
+
+    /* Collage preview of the small photo set (adapts to 1, 2, or 3+ photos) */
+    .set-collage {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.65fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 4px;
+      padding: 12px 12px 0;
+      background: var(--surface);
+      aspect-ratio: 16 / 10;
+    }
+
+    .set-collage.count-1 {
+      grid-template-columns: 1fr;
+      grid-template-rows: 1fr;
+    }
+
+    .set-collage.count-2 {
+      grid-template-columns: 1.15fr 1fr;
+      grid-template-rows: 1fr;
+    }
+
+    .set-collage.count-1 .collage-tile.main,
+    .set-collage.count-2 .collage-tile.main {
+      grid-row: 1;
+    }
+
+    .sets-grid.featured-first .set-card:first-child .set-collage {
+      padding: 14px;
+      aspect-ratio: auto;
+      min-height: 340px;
+    }
+
+    .collage-tile {
+      position: relative;
+      overflow: hidden;
+      border-radius: 11px;
+      background: var(--bg-warm);
+      padding: 0;
+      border: none;
+      width: 100%;
+      height: 100%;
+    }
+
+    .collage-tile.main {
+      grid-row: 1 / 3;
+      border-radius: 13px;
+    }
+
+    .collage-tile picture {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .collage-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s var(--ease), filter 0.3s ease;
+    }
+
+    .collage-tile:hover img {
+      transform: scale(1.06);
+    }
+
+    .collage-more-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(16, 30, 24, 0.56);
+      color: #fffdf9;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      backdrop-filter: blur(2px);
+      transition: background 0.25s ease;
+    }
+
+    .collage-tile:hover .collage-more-overlay {
+      background: rgba(16, 30, 24, 0.42);
+    }
+
+    .set-count-pill {
+      position: absolute;
+      top: 22px;
+      left: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(16, 30, 24, 0.78);
+      backdrop-filter: blur(8px);
+      color: #fffdf9;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      pointer-events: none;
+    }
+
+    .set-body {
+      padding: 22px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .sets-grid.featured-first .set-card:first-child .set-body {
+      padding: 32px 32px 30px 18px;
+      justify-content: center;
+    }
+
+    .set-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--cranberry);
+      margin-bottom: 8px;
+    }
+
+    .set-meta .dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .set-meta .location {
+      color: var(--muted);
+    }
+
+    .set-title {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--forest);
+    }
+
+    .sets-grid.featured-first .set-card:first-child .set-title {
+      font-size: 2.25rem;
+    }
+
+    .set-desc {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      line-height: 1.6;
+    }
+
+    .set-footer {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .open-set-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 17px;
+      border-radius: 999px;
+      border: 1px solid var(--forest);
+      background: var(--forest);
+      color: #fffdf9;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: background 0.2s ease, transform 0.2s var(--ease);
+    }
+
+    .open-set-btn:hover {
+      background: var(--forest-mid);
+      transform: translateX(2px);
+    }
+
+    /* =========================================================================
+       FOOTER
+       ========================================================================= */
+    .site-footer {
+      padding: 24px 0 64px;
+      text-align: center;
+      background: linear-gradient(180deg, transparent, rgba(243, 236, 225, 0.55));
+    }
+
+    .footer-ornament {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      color: var(--gold);
+      margin-bottom: 28px;
+    }
+
+    .footer-ornament span {
+      display: block;
+      width: 56px;
+      height: 1px;
+      background: rgba(184, 138, 68, 0.45);
+    }
+
+    .footer-greeting {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--forest);
+    }
+
+    .footer-sub {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* =========================================================================
+       IMMERSIVE SINGLE-PHOTO VIEWER MODAL
+       ========================================================================= */
+    .viewer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(10, 18, 15, 0.97);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: #f8f4ed;
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.26s ease, visibility 0.26s ease;
+    }
+
+    .viewer-backdrop.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .slideshow-progress {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold), #e7c27d);
+      z-index: 120;
+      transition: width 0.1s linear;
+    }
+
+    .viewer-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 10px 18px;
+      border-bottom: 1px solid rgba(255, 253, 249, 0.08);
+      flex-shrink: 0;
+      z-index: 20;
+    }
+
+    .viewer-set-info {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      min-width: 0;
+    }
+
+    .viewer-set-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 600;
+      color: #fffdf9;
+      line-height: 1.1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .viewer-set-sub {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: rgba(248, 244, 237, 0.65);
+    }
+
+    .viewer-counter {
+      color: #e4c17a;
+      font-weight: 600;
+    }
+
+    .viewer-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .viewer-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 34px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 253, 249, 0.16);
+      background: rgba(255, 253, 249, 0.07);
+      color: #fffdf9;
+      font-size: 0.78rem;
+      font-weight: 600;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .viewer-btn:hover {
+      background: rgba(255, 253, 249, 0.16);
+      border-color: rgba(228, 193, 122, 0.6);
+    }
+
+    .viewer-btn.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #101e18;
+    }
+
+    .viewer-btn.icon-only {
+      width: 34px;
+      padding: 0;
+    }
+
+    /* Full-Bleed Main Photo Stage (zero horizontal padding; controls float on top) */
+    .viewer-stage {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      overflow: hidden;
+      user-select: none;
+    }
+
+    .viewer-image-wrap {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      overflow: hidden;
+    }
+
+    .viewer-image-wrap.zoomed {
+      overflow: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-color: rgba(228, 193, 122, 0.45) transparent;
+      scrollbar-width: thin;
+    }
+
+    .viewer-image-wrap.zoomed::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+
+    .viewer-image-wrap.zoomed::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .viewer-image-wrap.zoomed::-webkit-scrollbar-thumb {
+      background: rgba(228, 193, 122, 0.38);
+      border-radius: 999px;
+    }
+
+    .viewer-image-wrap.zoomed::-webkit-scrollbar-thumb:hover {
+      background: rgba(228, 193, 122, 0.65);
+    }
+
+    .viewer-picture {
+      display: contents;
+    }
+
+    .viewer-img {
+      margin: auto;
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      flex-shrink: 0;
+      cursor: zoom-in;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+      transition: opacity 0.22s ease;
+      -webkit-user-drag: none;
+    }
+
+    .viewer-img.fading {
+      opacity: 0.15;
+    }
+
+    .viewer-image-wrap.zoomed .viewer-img {
+      max-width: none;
+      max-height: none;
+      cursor: grab;
+    }
+
+    .viewer-image-wrap.zoomed.dragging .viewer-img {
+      cursor: grabbing;
+    }
+
+    /* Left / Right arrows hover over the photo */
+    .stage-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 253, 249, 0.22);
+      background: rgba(12, 22, 18, 0.52);
+      color: #fffdf9;
+      display: grid;
+      place-items: center;
+      backdrop-filter: blur(8px);
+      opacity: 0.55;
+      transition: opacity 0.2s ease, background 0.2s ease, transform 0.2s var(--ease), border-color 0.2s ease;
+      z-index: 12;
+    }
+
+    .viewer-stage:hover .stage-nav-btn {
+      opacity: 0.85;
+    }
+
+    .stage-nav-btn:hover {
+      opacity: 1 !important;
+      background: rgba(184, 138, 68, 0.92);
+      border-color: var(--gold);
+      color: #101e18;
+      transform: translateY(-50%) scale(1.06);
+    }
+
+    .stage-nav-btn.prev { left: 16px; }
+    .stage-nav-btn.next { right: 16px; }
+
+    /* Optional Per-Image Description Floating Over the Photo */
+    .viewer-caption-overlay {
+      position: absolute;
+      left: 50%;
+      bottom: 84px;
+      transform: translateX(-50%);
+      max-width: min(680px, calc(100% - 32px));
+      padding: 9px 18px;
+      border-radius: 12px;
+      background: rgba(12, 22, 18, 0.72);
+      border: 1px solid rgba(255, 253, 249, 0.14);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      text-align: center;
+      pointer-events: none;
+      z-index: 10;
+      transition: opacity 0.25s ease;
+    }
+
+    .viewer-caption-overlay.hidden {
+      display: none;
+    }
+
+    .viewer-caption-text {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #fffdf9;
+      line-height: 1.35;
+    }
+
+    /* Floating Hover-Revealed Filmstrip Gallery (very transparent until hovered) */
+    .viewer-filmstrip-dock {
+      position: absolute;
+      left: 50%;
+      bottom: 14px;
+      transform: translateX(-50%);
+      max-width: calc(100vw - 28px);
+      padding: 8px 12px;
+      border-radius: 14px;
+      background: rgba(12, 22, 18, 0.55);
+      border: 1px solid rgba(255, 253, 249, 0.12);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      opacity: 0.14;
+      z-index: 16;
+      transition: opacity 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+    }
+
+    .viewer-filmstrip-dock:hover,
+    .viewer-filmstrip-dock:focus-within {
+      opacity: 1;
+      background: rgba(12, 22, 18, 0.86);
+      border-color: rgba(255, 253, 249, 0.22);
+    }
+
+    .filmstrip {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 2px;
+      scrollbar-width: none;
+    }
+
+    .filmstrip::-webkit-scrollbar {
+      display: none;
+    }
+
+    .film-thumb {
+      position: relative;
+      width: 58px;
+      height: 42px;
+      padding: 0;
+      border-radius: 7px;
+      overflow: hidden;
+      border: 2px solid transparent;
+      background: #1a2c24;
+      flex-shrink: 0;
+      opacity: 0.65;
+      transition: opacity 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease);
+    }
+
+    .film-thumb:hover {
+      opacity: 0.95;
+    }
+
+    .film-thumb.active {
+      opacity: 1;
+      border-color: #e4c17a;
+      transform: translateY(-2px);
+    }
+
+    .film-thumb picture {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .film-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @media (hover: none) {
+      .stage-nav-btn {
+        opacity: 0.82;
+      }
+      .viewer-filmstrip-dock {
+        opacity: 0.68;
+      }
+    }
+
+    /* =========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================= */
+    @media (max-width: 960px) {
+      .sets-grid,
+      .sets-grid.featured-first .set-card:first-child {
+        grid-template-columns: 1fr;
       }
 
-      .card-img-cover-225 {
-        height: 250px;
-        overflow: hidden;
-        background-size: cover;
-        background-repeat: no-repeat;
-        background-position: center;
+      .sets-grid.featured-first .set-card:first-child .set-collage {
+        min-height: 0;
+        aspect-ratio: 16 / 10;
+        padding: 12px 12px 0;
       }
 
-      .slbIframeCont video {
-        position: absolute;
-        top: 0;
-        left: 0;
-        max-height: 100%;
-        width: auto;
-        margin-left: 50%;
-        transform: translateX(-50%);
+      .sets-grid.featured-first .set-card:first-child .set-body {
+        padding: 22px 24px 24px;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .pill-btn .btn-label-sm {
+        display: none;
       }
 
-      @media (min-width: 768px) {
-        .bd-placeholder-img-lg {
-          font-size: 3.5rem;
-        }
+      .hero {
+        padding: 32px 0 22px;
       }
-    </style>
-  </head>
 
-  <body>
-    <header>
-      <div class="navbar navbar-dark bg-dark shadow-sm">
-        <div class="container d-inline-flex justify-content-between">
-          <a href="#" class="navbar-brand d-flex align-items-center">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="20"
-              height="20"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              aria-hidden="true"
-              class="me-2"
-              viewBox="0 0 24 24"
-            >
-              <path
-                d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"
-              />
-              <circle cx="12" cy="13" r="4" />
+      .viewer-topbar {
+        padding: 9px 12px;
+      }
+
+      .viewer-btn .v-label {
+        display: none;
+      }
+
+      .stage-nav-btn {
+        width: 40px;
+        height: 40px;
+      }
+
+      .stage-nav-btn.prev { left: 10px; }
+      .stage-nav-btn.next { right: 10px; }
+
+      .viewer-caption-overlay {
+        bottom: 76px;
+        padding: 7px 14px;
+      }
+
+      .viewer-caption-text {
+        font-size: 1.05rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <!-- Subtle Falling Snow Canvas (toggleable in header) -->
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="#top" class="brand" aria-label="Berman Family Home">
+          <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2L7.5 9h3L6 15.5h3.5L5 21h14l-4.5-5.5H18L13.5 9h3L12 2z"/>
+            <path d="M12 21v2"/>
+          </svg>
+          <span>berman.family</span>
+        </a>
+
+        <div class="year-dropdown" id="year-dropdown">
+          <button
+            type="button"
+            class="brand-year"
+            id="year-dropdown-btn"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="year-dropdown-menu"
+            title="View prior years on berman.family"
+          >
+            <span>2026</span>
+            <svg class="year-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
             </svg>
-            <strong>Berman Family 2024</strong>
-          </a>
-          <span>
-            <a href="#" class="px-3 text-white">2024</a>
-            <a href="/2023" class="px-3 text-white">2023</a>
-            <a href="/2022" class="px-3 text-white">2022</a>
-          </span>
-        </div>
-      </div>
-    </header>
+          </button>
 
-    <main>
-      <section class="py-5 text-center container">
-        <div class="row py-lg-5">
-          <div class="col-lg-6 col-md-8 mx-auto">
-            <h1 class="fw-light">Berman family 2024 year in review</h1>
-            <p class="lead text-muted">
-              Each of the albums below have multiple photos or videos in them.
-              Click the "View" button on the album to see the rest of the photos
-              and videos!
-            </p>
+          <div class="year-menu" id="year-dropdown-menu" role="menu" aria-label="Prior years">
+            <div class="year-menu-label">Prior Years</div>
+            <a class="year-menu-link" role="menuitem" href="https://berman.family/2025"><span>2025</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a class="year-menu-link" role="menuitem" href="https://berman.family/2024"><span>2024</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a class="year-menu-link" role="menuitem" href="https://berman.family/2023"><span>2023</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a class="year-menu-link" role="menuitem" href="https://berman.family/2022"><span>2022</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a class="year-menu-link" role="menuitem" href="https://berman.family/2021"><span>2021</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a class="year-menu-link" role="menuitem" href="https://berman.family/2020"><span>2020</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a class="year-menu-link" role="menuitem" href="https://berman.family/2019"><span>2019</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a class="year-menu-link" role="menuitem" href="https://berman.family/2018"><span>2018</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a class="year-menu-link" role="menuitem" href="https://berman.family/2017"><span>2017</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
           </div>
         </div>
-      </section>
+      </div>
 
-      <div class="album py-5 bg-light">
-        <div class="container">
-          <div
-            class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3"
-            id="album-cards"
-          ></div>
+      <div class="header-actions">
+        <button type="button" id="snow-toggle-btn" class="pill-btn" aria-pressed="false" title="Toggle gentle snowfall" hidden>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/>
+            <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/><line x1="19.07" y1="4.93" x2="4.93" y2="19.07"/>
+          </svg>
+          <span class="btn-label-sm">Snow</span>
+        </button>
+
+        <button type="button" id="hero-slideshow-header-btn" class="pill-btn primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <polygon points="6 4 20 12 6 20 6 4"/>
+          </svg>
+          <span>Slideshow</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="eyebrow" id="hero-eyebrow">Holiday Edition · 2026</div>
+        <h1 class="hero-title" id="hero-title">Warm Wishes &amp; <em>2026</em> Memories</h1>
+        <p class="hero-subtitle" id="hero-subtitle">
+          Welcome to our family photo album for the year. Pull up a chair, pour something warm, and click into any of the small photo sets below to browse our favorite moments from 2026.
+        </p>
+      </div>
+    </section>
+
+    <!-- Multiple Small Photo Sets Grid -->
+    <section class="sets-section" id="photo-sets">
+      <div class="container">
+        <div class="sets-grid featured-first" id="sets-grid">
+          <!-- Populated dynamically from PHOTO_SETS -->
         </div>
       </div>
-    </main>
+    </section>
+  </main>
 
-    <footer class="text-muted py-5">
-      <div class="container">
-        <p class="float-end mb-1">
-          <a href="#">Back to top</a>
-        </p>
-        <p class="mb-1">&copy; Brendan &amp; Lauren Berman, 2024</p>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-ornament" aria-hidden="true">
+        <span></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2L7.5 9h3L6 15.5h3.5L5 21h14l-4.5-5.5H18L13.5 9h3L12 2z"/>
+        </svg>
+        <span></span>
       </div>
-    </footer>
+      <p class="footer-greeting">Wishing You Warmth, Health &amp; Joy in 2027</p>
+      <p class="footer-sub">Hosted with love at berman.family</p>
+    </div>
+  </footer>
 
-    <script src="dist/bootstrap.bundle.min.js"></script>
-    <script src="dist/simpleLightbox.min.js"></script>
+  <!-- =========================================================================
+       INTERACTIVE SINGLE-PHOTO VIEWER MODAL
+       ========================================================================= -->
+  <div class="viewer-backdrop" id="photo-viewer" role="dialog" aria-modal="true" aria-labelledby="viewer-set-title" aria-hidden="true">
+    <div class="slideshow-progress" id="slideshow-progress"></div>
 
-    <script type="text/javascript">
-      function titleToClassName(title) {
-        title = title.toLowerCase();
-        // replace consecutive non-alphanumeric with a single dash
-        return title.replace(/[^a-z0-9]+/g, "-");
+    <!-- Compact Top Toolbar -->
+    <div class="viewer-topbar">
+      <div class="viewer-set-info">
+        <h2 class="viewer-set-title" id="viewer-set-title">Photo Set</h2>
+        <div class="viewer-set-sub">
+          <span class="viewer-counter" id="viewer-counter">1 of 4</span>
+          <span aria-hidden="true">·</span>
+          <span id="viewer-set-meta">December 2026 · Home</span>
+        </div>
+      </div>
+
+      <div class="viewer-controls">
+        <button type="button" class="viewer-btn" id="viewer-play-btn" title="Play or pause slideshow (Space)">
+          <svg id="viewer-play-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <polygon points="6 4 20 12 6 20 6 4"/>
+          </svg>
+          <span class="v-label" id="viewer-play-label">Slideshow</span>
+        </button>
+
+        <button type="button" class="viewer-btn" id="viewer-zoom-btn" title="Zoom photo (Z)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            <line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/>
+          </svg>
+          <span class="v-label">Zoom</span>
+        </button>
+
+        <button type="button" class="viewer-btn icon-only" id="viewer-close-btn" title="Close viewer (Esc)" aria-label="Close photo viewer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Full-Bleed Single Photo Stage -->
+    <div class="viewer-stage" id="viewer-stage">
+      <button type="button" class="stage-nav-btn prev" id="viewer-prev-btn" aria-label="Previous photo">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+      </button>
+
+      <div class="viewer-image-wrap" id="viewer-image-wrap">
+        <picture class="viewer-picture" id="viewer-picture">
+          <source id="viewer-source-jxl" srcset="" type="image/jxl" />
+          <source id="viewer-source-webp" srcset="" type="image/webp" />
+          <img class="viewer-img" id="viewer-img" src="" alt="" title="Click to toggle zoom" />
+        </picture>
+      </div>
+
+      <button type="button" class="stage-nav-btn next" id="viewer-next-btn" aria-label="Next photo">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"/>
+        </svg>
+      </button>
+
+      <!-- Optional Per-Image Description Overlay (only shown when a caption is provided) -->
+      <div class="viewer-caption-overlay hidden" id="viewer-caption-overlay">
+        <p class="viewer-caption-text" id="viewer-caption"></p>
+      </div>
+
+      <!-- Hover-Revealed Filmstrip Gallery for Current Photo Set -->
+      <div class="viewer-filmstrip-dock" id="viewer-filmstrip-dock">
+        <div class="filmstrip" id="viewer-filmstrip" role="listbox" aria-label="Photos in this set"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       EASY-TO-EDIT PHOTO DATA & INTERACTIVE VIEWER LOGIC
+       ========================================================================= -->
+  <script>
+    /**
+     * =========================================================================
+     * HOW TO ADD OR EDIT PHOTOS
+     * =========================================================================
+     * 1. Place each photo in `img/2026/<set-folder>/` in three formats:
+     *    `.jxl` (JPEG XL), `.webp` (WebP), and `.jpg` (plain JPEG fallback).
+     * 2. Edit the `PHOTO_SETS` list below — each photo's `src` is loaded
+     *    automatically from `img/2026/` via a `<picture>` element preferring
+     *    JPEG XL -> WebP -> JPEG. You do not need to include `img/2026/` or
+     *    a file extension (e.g., `"family-photos/lauren-and-brendan-01"`).
+     * 3. Add, remove, or reorder sets and photos freely. `caption` is optional.
+     * =========================================================================
+     */
+    const PHOTO_BASE_PATH = "img/2026/";
+
+    function resolvePhotoUrls(src) {
+      if (!src) return { jxl: "", webp: "", jpg: "" };
+      let clean = src.trim();
+      if (/^(https?:\/\/|\/|data:)/.test(clean)) {
+        const base = clean.replace(/\.(jxl|webp|jpe?g)$/i, "");
+        return { jxl: `${base}.jxl`, webp: `${base}.webp`, jpg: `${base}.jpg` };
       }
+      clean = clean.replace(/^\.?\//, "");
+      if (clean.startsWith(PHOTO_BASE_PATH)) {
+        clean = clean.slice(PHOTO_BASE_PATH.length);
+      }
+      const base = `${PHOTO_BASE_PATH}${clean.replace(/\.(jxl|webp|jpe?g)$/i, "")}`;
+      return {
+        jxl: `${base}.jxl`,
+        webp: `${base}.webp`,
+        jpg: `${base}.jpg`
+      };
+    }
 
-      function renderImages() {
-        // setup lightbox options
-        SimpleLightbox.defaults.videoRegex = new RegExp(/\.mov|\.mp4/);
-        SimpleLightbox.defaults.beforeSetContent = function (
-          contents,
-          lightboxThis
-        ) {
-          const iframe = contents.querySelector("iframe");
-          if (!iframe) {
-            return;
+    function createPictureElement(photo, fallbackAlt, loading = "lazy") {
+      const urls = resolvePhotoUrls(photo.src);
+      const picture = document.createElement("picture");
+
+      const sourceJxl = document.createElement("source");
+      sourceJxl.srcset = urls.jxl;
+      sourceJxl.type = "image/jxl";
+      picture.appendChild(sourceJxl);
+
+      const sourceWebp = document.createElement("source");
+      sourceWebp.srcset = urls.webp;
+      sourceWebp.type = "image/webp";
+      picture.appendChild(sourceWebp);
+
+      const img = document.createElement("img");
+      img.src = urls.jpg;
+      img.alt = photo.alt || photo.caption || fallbackAlt || "";
+      if (loading) img.loading = loading;
+      picture.appendChild(img);
+
+      return picture;
+    }
+
+    const PHOTO_SETS = [
+      {
+        "id": "family-photos",
+        "title": "2026 Family Portraits",
+        "date": "October & November 2026",
+        "location": "Fall & Holiday Sessions",
+        "description": "Our 2026 family portrait sessions—golden autumn light in the garden and a festive studio shoot with both boys.",
+        "photos": [
+          {
+            "src": "family-photos/lauren-and-brendan-01",
+            "alt": "2026 Family Portraits"
+          },
+          {
+            "src": "family-photos/lauren-and-brendan-11_original",
+            "alt": "2026 Family Portraits"
+          },
+          {
+            "src": "family-photos/lauren-and-brendan-04",
+            "alt": "2026 Family Portraits"
+          },
+          {
+            "src": "family-photos/lauren-and-brendan-20",
+            "alt": "2026 Family Portraits"
+          },
+          {
+            "src": "family-photos/img_9425",
+            "alt": "2026 Family Portraits"
+          },
+          {
+            "src": "family-photos/berman_day3296a9176",
+            "alt": "2026 Family Portraits"
           }
-          // create video element
-          const video = document.createElement("video");
-          video.src = iframe.src;
-          video.autoplay = "true";
-          video.controls = "true";
-          video.width = "800";
-
-          // swap out for video element
-          iframe.parentElement.appendChild(video);
-          iframe.parentElement.removeChild(iframe);
-        };
-
-        let albumsHtml = "";
-        for (let album of IMAGES) {
-          const folder = album.folderName;
-          const description = album.description.replace(new RegExp('~~(.+)~~'), '<s>$1</s>');
-          const date = album.date ? album.date : "";
-          const files = album.files;
-          if (files.length === 0) {
-            continue;
+        ]
+      },
+      {
+        "id": "baby-callan",
+        "title": "Welcome Baby Callan — First Year",
+        "date": "December 2025 – December 2026",
+        "location": "Home & Around Town",
+        "description": "From newborn snuggles at the hospital to swim class, tummy time with Dasher, pulling up to stand, and celebrating his first year.",
+        "photos": [
+          {
+            "src": "baby-callan/20251207_113006",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20251207_152047",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20251208_091531",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20251213_193304",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20251214_091142",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20251215_193217",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_6716",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_6776",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260110_144223",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_6820",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_6973",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/41a07310-e53e-42ba-9077-204af659c0e4",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_7469",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_7633",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260412_183721",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_7718",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_7745",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_7748",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260513_104709",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260513_104743",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260517_183600",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_7891",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_7896",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260614_153033",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260617_190136",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260624_185136",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260703_181949",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_8136",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_8183",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260715_132953",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260715_190323",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20260716_084633",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_8731",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_7410",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_9646",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20261210_165256",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/20261219_172358",
+            "alt": "Welcome Baby Callan — First Year"
           }
-          const className = titleToClassName(album.folderName);
-          const firstFile = files[0];
-          const html = `<div class="col" id="card-${className}">
-                <div class="card shadow-sm">
-                  <div class="card-img-top card-img-cover-225" style="background-image: url('./img/${folder}/${firstFile.filename}');">
-                  </div>
+        ]
+      },
+      {
+        "id": "house-construction",
+        "title": "House Remodel & Construction",
+        "date": "February – Fall 2026",
+        "location": "Pacifica",
+        "description": "Watching our home transform all year—from moving boxes and stripping down to the studs to framing a brand-new second story.",
+        "photos": [
+          {
+            "src": "house-construction/20260210_143259",
+            "alt": "House Remodel & Construction"
+          },
+          {
+            "src": "house-construction/20260318_165913",
+            "alt": "House Remodel & Construction"
+          },
+          {
+            "src": "house-construction/20260418_125924",
+            "alt": "House Remodel & Construction"
+          },
+          {
+            "src": "house-construction/20260610_111612",
+            "alt": "House Remodel & Construction"
+          },
+          {
+            "src": "house-construction/20260710_112205",
+            "alt": "House Remodel & Construction"
+          },
+          {
+            "src": "house-construction/img_2622",
+            "alt": "House Remodel & Construction"
+          },
+          {
+            "src": "house-construction/img_1682",
+            "alt": "House Remodel & Construction"
+          }
+        ]
+      },
+      {
+        "id": "tahoe-skiing",
+        "title": "Lake Tahoe Ski Trip",
+        "date": "March 2026",
+        "location": "Northstar, Lake Tahoe",
+        "description": "Bluebird mountain mornings, chairlift rides, and hitting the slopes together in Tahoe.",
+        "photos": [
+          {
+            "src": "tahoe-skiing/img_7073",
+            "alt": "Lake Tahoe Ski Trip"
+          },
+          {
+            "src": "tahoe-skiing/20260303_121833",
+            "alt": "Lake Tahoe Ski Trip"
+          },
+          {
+            "src": "tahoe-skiing/img_7078",
+            "alt": "Lake Tahoe Ski Trip"
+          },
+          {
+            "src": "tahoe-skiing/20260304_113214",
+            "alt": "Lake Tahoe Ski Trip"
+          },
+          {
+            "src": "tahoe-skiing/20260304_113216",
+            "alt": "Lake Tahoe Ski Trip"
+          }
+        ]
+      },
+      {
+        "id": "homemade-pasta",
+        "title": "Homemade Pasta Night",
+        "date": "March 2026",
+        "location": "Home Kitchen",
+        "description": "Flour on the counter, rolling fresh fettuccine sheets together, and taste-testing the finished bowl.",
+        "photos": [
+          {
+            "src": "homemade-pasta/img_7400",
+            "alt": "Homemade Pasta Night"
+          },
+          {
+            "src": "homemade-pasta/img_7404",
+            "alt": "Homemade Pasta Night"
+          },
+          {
+            "src": "homemade-pasta/img_7412",
+            "alt": "Homemade Pasta Night"
+          },
+          {
+            "src": "homemade-pasta/img_7432",
+            "alt": "Homemade Pasta Night"
+          },
+          {
+            "src": "homemade-pasta/img_7437",
+            "alt": "Homemade Pasta Night"
+          }
+        ]
+      },
+      {
+        "id": "omakase-date-night",
+        "title": "Omakase Date Night",
+        "date": "March 2026",
+        "location": "San Francisco",
+        "description": "A special parents' night out at the sushi counter in San Francisco.",
+        "photos": [
+          {
+            "src": "omakase-date-night/20260313_183443",
+            "alt": "Omakase Date Night"
+          },
+          {
+            "src": "omakase-date-night/20260313_174610",
+            "alt": "Omakase Date Night"
+          },
+          {
+            "src": "omakase-date-night/20260313_175040",
+            "alt": "Omakase Date Night"
+          },
+          {
+            "src": "omakase-date-night/20260313_182752",
+            "alt": "Omakase Date Night"
+          },
+          {
+            "src": "omakase-date-night/20260313_183511",
+            "alt": "Omakase Date Night"
+          },
+          {
+            "src": "omakase-date-night/20260313_190240",
+            "alt": "Omakase Date Night"
+          }
+        ]
+      },
+      {
+        "id": "spring-soccer",
+        "title": "Spring Soccer",
+        "date": "April 2026",
+        "location": "Bayside Fields",
+        "description": "Saturday morning huddles, dribbling across the turf, and learning the game.",
+        "photos": [
+          {
+            "src": "spring-soccer/img_7644",
+            "alt": "Spring Soccer"
+          },
+          {
+            "src": "spring-soccer/img_7548",
+            "alt": "Spring Soccer"
+          },
+          {
+            "src": "spring-soccer/img_7551",
+            "alt": "Spring Soccer"
+          },
+          {
+            "src": "spring-soccer/img_7552",
+            "alt": "Spring Soccer"
+          }
+        ]
+      },
+      {
+        "id": "easter",
+        "title": "Easter Sunday",
+        "date": "April 2026",
+        "location": "East Bay",
+        "description": "Springtime family portraits surrounded by green hills and garden blooms on Easter.",
+        "photos": [
+          {
+            "src": "easter/img_1788",
+            "alt": "Easter Sunday"
+          },
+          {
+            "src": "easter/img_7568",
+            "alt": "Easter Sunday"
+          }
+        ]
+      },
+      {
+        "id": "giants-game",
+        "title": "San Francisco Giants Game",
+        "date": "May 2026",
+        "location": "Oracle Park",
+        "description": "Popcorn, sunshine, and baby's first ballgame complete with bright orange ear muffs.",
+        "photos": [
+          {
+            "src": "giants-game/20260523_142055",
+            "alt": "San Francisco Giants Game"
+          },
+          {
+            "src": "giants-game/20260523_142141",
+            "alt": "San Francisco Giants Game"
+          },
+          {
+            "src": "giants-game/20260523_143108",
+            "alt": "San Francisco Giants Game"
+          }
+        ]
+      },
+      {
+        "id": "little-moments",
+        "title": "Everyday & Preschool Moments",
+        "date": "March – July 2026",
+        "location": "Home & Preschool",
+        "description": "Twilight window views, kitchen helpers, spring portraits, and snack-time giggles with friends.",
+        "photos": [
+          {
+            "src": "little-moments/img_7693",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/img_7530",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/img_7538",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/img-20260701-wa0014",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/img-20260701-wa0020",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/img_8051",
+            "alt": "Everyday & Preschool Moments"
+          }
+        ]
+      },
+      {
+        "id": "fourth-of-july",
+        "title": "Fourth of July",
+        "date": "July 2026",
+        "location": "Peninsula",
+        "description": "Patriotic tees, festive face paint, and smiling family selfies on the Fourth.",
+        "photos": [
+          {
+            "src": "fourth-of-july/20260704_183541",
+            "alt": "Fourth of July"
+          },
+          {
+            "src": "fourth-of-july/20260704_130820",
+            "alt": "Fourth of July"
+          },
+          {
+            "src": "fourth-of-july/20260704_183619-0",
+            "alt": "Fourth of July"
+          },
+          {
+            "src": "fourth-of-july/20260704_183620",
+            "alt": "Fourth of July"
+          }
+        ]
+      },
+      {
+        "id": "disneyland",
+        "title": "Disneyland Adventure",
+        "date": "July 2026",
+        "location": "Anaheim",
+        "description": "A magical father-son flight down to Disneyland—carousel rides, Cars Land, and hugs with Minnie, Pooh, Tigger, Judy, and Nick.",
+        "photos": [
+          {
+            "src": "disneyland/20260722_101758",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/20260722_124104",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/20260722_153246",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/20260722_192604",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/20260722_201820",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/20260723_085546",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/20260723_103949",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/20260723_110953",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/20260723_144500",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/20260723_144544",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/20260723_144608-0",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/346351906_high",
+            "alt": "Disneyland Adventure"
+          },
+          {
+            "src": "disneyland/968",
+            "alt": "Disneyland Adventure"
+          }
+        ]
+      },
+      {
+        "id": "birthday-party",
+        "title": "Birthday Party at The Little Gym",
+        "date": "August 2026",
+        "location": "San Bruno",
+        "description": "Swinging from the rings, tumbling with friends, and celebrating with cake and balloons.",
+        "photos": [
+          {
+            "src": "birthday-party/img_8445",
+            "alt": "Birthday Party at The Little Gym"
+          },
+          {
+            "src": "birthday-party/20260822_120125-0",
+            "alt": "Birthday Party at The Little Gym"
+          },
+          {
+            "src": "birthday-party/img_8384",
+            "alt": "Birthday Party at The Little Gym"
+          },
+          {
+            "src": "birthday-party/img_8386",
+            "alt": "Birthday Party at The Little Gym"
+          },
+          {
+            "src": "birthday-party/img_8403",
+            "alt": "Birthday Party at The Little Gym"
+          },
+          {
+            "src": "birthday-party/img_8468",
+            "alt": "Birthday Party at The Little Gym"
+          }
+        ]
+      },
+      {
+        "id": "yosemite",
+        "title": "Yosemite Family Trip",
+        "date": "September 2026",
+        "location": "Yosemite National Park",
+        "description": "Lodge playground swings and hiking along the Merced River with both boys in packs beneath Half Dome.",
+        "photos": [
+          {
+            "src": "yosemite/20260914_132528",
+            "alt": "Yosemite Family Trip"
+          },
+          {
+            "src": "yosemite/img_8652",
+            "alt": "Yosemite Family Trip"
+          },
+          {
+            "src": "yosemite/20260914_112108",
+            "alt": "Yosemite Family Trip"
+          },
+          {
+            "src": "yosemite/20260914_115801",
+            "alt": "Yosemite Family Trip"
+          },
+          {
+            "src": "yosemite/img_8657",
+            "alt": "Yosemite Family Trip"
+          },
+          {
+            "src": "yosemite/20260914_132433",
+            "alt": "Yosemite Family Trip"
+          },
+          {
+            "src": "yosemite/20260914_134938",
+            "alt": "Yosemite Family Trip"
+          },
+          {
+            "src": "yosemite/img_8624",
+            "alt": "Yosemite Family Trip"
+          },
+          {
+            "src": "yosemite/img_8639",
+            "alt": "Yosemite Family Trip"
+          },
+          {
+            "src": "yosemite/img_8580",
+            "alt": "Yosemite Family Trip"
+          },
+          {
+            "src": "yosemite/img_8585",
+            "alt": "Yosemite Family Trip"
+          }
+        ]
+      },
+      {
+        "id": "filoli-nightfall",
+        "title": "Nightfall at Filoli",
+        "date": "September 2026",
+        "location": "Woodside",
+        "description": "Glowing jack-o'-lantern paths, illuminated gardens, and an autumn evening walk at Filoli.",
+        "photos": [
+          {
+            "src": "filoli-nightfall/20260926_204039-0",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_201909",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_201911",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_202240",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_202242",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_202245",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_202302",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_204457",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_205659",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_210249",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_211054",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_211104",
+            "alt": "Nightfall at Filoli"
+          },
+          {
+            "src": "filoli-nightfall/20260926_211309",
+            "alt": "Nightfall at Filoli"
+          }
+        ]
+      },
+      {
+        "id": "oogie-boogie-bash",
+        "title": "Oogie Boogie Bash",
+        "date": "October 2026",
+        "location": "Disney California Adventure",
+        "description": "A fun girls' night out in matching traffic-cone costumes through Cars Land and Pixar Pier.",
+        "photos": [
+          {
+            "src": "oogie-boogie-bash/img_8781",
+            "alt": "Oogie Boogie Bash"
+          },
+          {
+            "src": "oogie-boogie-bash/img_8789",
+            "alt": "Oogie Boogie Bash"
+          },
+          {
+            "src": "oogie-boogie-bash/img_8799",
+            "alt": "Oogie Boogie Bash"
+          },
+          {
+            "src": "oogie-boogie-bash/img_8805",
+            "alt": "Oogie Boogie Bash"
+          }
+        ]
+      },
+      {
+        "id": "big-sur-getaway",
+        "title": "Big Sur Getaway",
+        "date": "October 2026",
+        "location": "Big Sur",
+        "description": "Coastal firepit dinners, sunset wine, craft cocktails, and visiting the local chickens in Big Sur.",
+        "photos": [
+          {
+            "src": "big-sur-getaway/20261019_175443",
+            "alt": "Big Sur Getaway"
+          },
+          {
+            "src": "big-sur-getaway/20261019_175416",
+            "alt": "Big Sur Getaway"
+          },
+          {
+            "src": "big-sur-getaway/img_8858",
+            "alt": "Big Sur Getaway"
+          },
+          {
+            "src": "big-sur-getaway/img_8860",
+            "alt": "Big Sur Getaway"
+          },
+          {
+            "src": "big-sur-getaway/img_8866",
+            "alt": "Big Sur Getaway"
+          }
+        ]
+      },
+      {
+        "id": "halloween",
+        "title": "Pumpkin Carving & Halloween",
+        "date": "October 2026",
+        "location": "San Francisco & Pacifica",
+        "description": "Carving jack-o'-lanterns with friends and trick-or-treating around the neighborhood in our glowing wagon.",
+        "photos": [
+          {
+            "src": "halloween/img_9518",
+            "alt": "Pumpkin Carving & Halloween"
+          },
+          {
+            "src": "halloween/img_9436",
+            "alt": "Pumpkin Carving & Halloween"
+          },
+          {
+            "src": "halloween/img_9439",
+            "alt": "Pumpkin Carving & Halloween"
+          },
+          {
+            "src": "halloween/img_9447",
+            "alt": "Pumpkin Carving & Halloween"
+          },
+          {
+            "src": "halloween/20261031_183219",
+            "alt": "Pumpkin Carving & Halloween"
+          },
+          {
+            "src": "halloween/20261031_183222",
+            "alt": "Pumpkin Carving & Halloween"
+          },
+          {
+            "src": "halloween/20261031_183234",
+            "alt": "Pumpkin Carving & Halloween"
+          },
+          {
+            "src": "halloween/20261031_184501",
+            "alt": "Pumpkin Carving & Halloween"
+          }
+        ]
+      }
+    ];
 
-                  <div class="card-body">
-                    <p class="card-text">${description}</p>
-                    <div class="d-flex justify-content-between align-items-center">
-                      <div class="btn-group">
-                        <button type="button" class="btn btn-sm btn-outline-secondary">View ${files.length} photos</button>
-                      </div>
-                      <small class="text-muted">${date}</small>
-                    </div>
-                  </div>
-                </div>
-              </div>`;
-          albumsHtml += html;
+    /* =========================================================================
+       STATE & DOM REFERENCES
+       ========================================================================= */
+    const state = {
+      viewerOpen: false,
+      setIndex: 0,
+      photoIndex: 0,
+      zoomed: false,
+      slideshowPlaying: false,
+      slideshowAllSets: false,
+      slideshowTimer: null,
+      slideshowStart: 0,
+      slideshowRaf: null,
+      snowEnabled: !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    };
+
+    const SLIDESHOW_DURATION_MS = 4500;
+
+    const el = {
+      setsGrid: document.getElementById("sets-grid"),
+
+      viewer: document.getElementById("photo-viewer"),
+      progress: document.getElementById("slideshow-progress"),
+      setTitle: document.getElementById("viewer-set-title"),
+      setMeta: document.getElementById("viewer-set-meta"),
+      counter: document.getElementById("viewer-counter"),
+      sourceJxl: document.getElementById("viewer-source-jxl"),
+      sourceWebp: document.getElementById("viewer-source-webp"),
+      img: document.getElementById("viewer-img"),
+      imgWrap: document.getElementById("viewer-image-wrap"),
+      captionOverlay: document.getElementById("viewer-caption-overlay"),
+      caption: document.getElementById("viewer-caption"),
+      filmstrip: document.getElementById("viewer-filmstrip"),
+
+      prevBtn: document.getElementById("viewer-prev-btn"),
+      nextBtn: document.getElementById("viewer-next-btn"),
+      closeBtn: document.getElementById("viewer-close-btn"),
+      playBtn: document.getElementById("viewer-play-btn"),
+      playIcon: document.getElementById("viewer-play-icon"),
+      playLabel: document.getElementById("viewer-play-label"),
+      zoomBtn: document.getElementById("viewer-zoom-btn"),
+
+      snowCanvas: document.getElementById("snow-canvas"),
+      snowToggleBtn: document.getElementById("snow-toggle-btn"),
+      heroSlideshowHeaderBtn: document.getElementById("hero-slideshow-header-btn"),
+      viewerStage: document.getElementById("viewer-stage"),
+      yearDropdown: document.getElementById("year-dropdown"),
+      yearDropdownBtn: document.getElementById("year-dropdown-btn")
+    };
+
+    /* =========================================================================
+       RENDER GALLERY
+       ========================================================================= */
+    function renderSets() {
+      el.setsGrid.classList.toggle("featured-first", PHOTO_SETS.length >= 3);
+      el.setsGrid.innerHTML = "";
+
+      PHOTO_SETS.forEach((set, originalIndex) => {
+        const card = document.createElement("article");
+        card.className = "set-card";
+
+        // Build 3-tile mosaic preview (main + up to 2 thumbnails)
+        const previewPhotos = set.photos.slice(0, 3);
+        const hasOverflow = set.photos.length >= 4;
+        const overflowCount = set.photos.length - 2;
+
+        const collage = document.createElement("div");
+        const countClass = previewPhotos.length === 1 ? " count-1" : previewPhotos.length === 2 ? " count-2" : "";
+        collage.className = "set-collage" + countClass;
+
+        previewPhotos.forEach((photo, idx) => {
+          const tileBtn = document.createElement("button");
+          tileBtn.type = "button";
+          tileBtn.className = "collage-tile" + (idx === 0 ? " main" : "");
+          tileBtn.setAttribute("aria-label", `Open photo ${idx + 1} of ${set.title}`);
+
+          const picture = createPictureElement(photo, set.title, originalIndex === 0 ? "eager" : "lazy");
+          tileBtn.appendChild(picture);
+
+          if (idx === 2 && hasOverflow) {
+            const more = document.createElement("span");
+            more.className = "collage-more-overlay";
+            more.textContent = `+${overflowCount}`;
+            tileBtn.appendChild(more);
+          }
+
+          tileBtn.addEventListener("click", () => openViewer(originalIndex, idx));
+          collage.appendChild(tileBtn);
+        });
+
+        const countPill = document.createElement("span");
+        countPill.className = "set-count-pill";
+        countPill.innerHTML = `
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>
+          </svg>
+          <span>${set.photos.length} ${set.photos.length === 1 ? "Photo" : "Photos"}</span>
+        `;
+        collage.appendChild(countPill);
+
+        const body = document.createElement("div");
+        body.className = "set-body";
+        body.innerHTML = `
+          <div>
+            <div class="set-meta">
+              <span>${set.date}</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span class="location">${set.location}</span>
+            </div>
+            <h3 class="set-title">${set.title}</h3>
+            <p class="set-desc">${set.description}</p>
+          </div>
+          <div class="set-footer">
+            <button type="button" class="open-set-btn">
+              <span>View photos</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </button>
+          </div>
+        `;
+
+        body.querySelector(".open-set-btn").addEventListener("click", () => openViewer(originalIndex, 0, false));
+
+        card.appendChild(collage);
+        card.appendChild(body);
+        el.setsGrid.appendChild(card);
+      });
+    }
+
+    /* =========================================================================
+       PHOTO VIEWER LOGIC (ALWAYS SINGLE PHOTO)
+       ========================================================================= */
+    function openViewer(setIndex, photoIndex = 0, startFullSlideshow = false) {
+      state.setIndex = (setIndex + PHOTO_SETS.length) % PHOTO_SETS.length;
+      const currentSet = PHOTO_SETS[state.setIndex];
+      state.photoIndex = Math.max(0, Math.min(photoIndex, currentSet.photos.length - 1));
+      state.zoomed = false;
+      state.viewerOpen = true;
+      state.slideshowAllSets = Boolean(startFullSlideshow);
+
+      document.body.classList.add("viewer-open");
+      el.viewer.classList.add("open");
+      el.viewer.setAttribute("aria-hidden", "false");
+
+      renderViewer(false);
+      updateHash();
+
+      if (startFullSlideshow) {
+        startSlideshowPlayback();
+      } else {
+        stopSlideshowPlayback();
+      }
+
+      el.closeBtn.focus({ preventScroll: true });
+    }
+
+    function closeViewer() {
+      stopSlideshowPlayback();
+      state.viewerOpen = false;
+      state.zoomed = false;
+      state.slideshowAllSets = false;
+
+      document.body.classList.remove("viewer-open");
+      el.viewer.classList.remove("open");
+      el.viewer.setAttribute("aria-hidden", "true");
+      resetZoom();
+
+      if (window.location.hash.startsWith("#set=")) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+    }
+
+    function renderViewer(animateFade = true) {
+      const currentSet = PHOTO_SETS[state.setIndex];
+      const photo = currentSet.photos[state.photoIndex];
+
+      el.setTitle.textContent = currentSet.title;
+      el.setMeta.textContent = `${currentSet.date} · ${currentSet.location}`;
+      el.counter.textContent = `${state.photoIndex + 1} of ${currentSet.photos.length}`;
+
+      // Reset zoom on image change
+      resetZoom();
+
+      // Crossfade photo (preferring JPEG XL -> WebP -> JPEG via <picture>)
+      const urls = resolvePhotoUrls(photo.src);
+      const applySources = () => {
+        el.sourceJxl.srcset = urls.jxl;
+        el.sourceWebp.srcset = urls.webp;
+        el.img.src = urls.jpg;
+        el.img.alt = photo.alt || photo.caption || currentSet.title;
+        el.img.classList.remove("fading");
+      };
+      if (animateFade) {
+        el.img.classList.add("fading");
+        window.setTimeout(applySources, 120);
+      } else {
+        applySources();
+      }
+
+      // Show floating caption overlay ONLY if a per-image description is given
+      const description = (photo.caption || "").trim();
+      if (description) {
+        el.caption.textContent = description;
+        el.captionOverlay.classList.remove("hidden");
+      } else {
+        el.caption.textContent = "";
+        el.captionOverlay.classList.add("hidden");
+      }
+
+      renderFilmstrip();
+      preloadAdjacent();
+    }
+
+    function renderFilmstrip() {
+      const currentSet = PHOTO_SETS[state.setIndex];
+      el.filmstrip.innerHTML = "";
+
+      currentSet.photos.forEach((photo, idx) => {
+        const thumb = document.createElement("button");
+        thumb.type = "button";
+        thumb.className = "film-thumb" + (idx === state.photoIndex ? " active" : "");
+        thumb.setAttribute("aria-label", `View photo ${idx + 1}`);
+        thumb.setAttribute("aria-selected", String(idx === state.photoIndex));
+
+        const picture = createPictureElement({ src: photo.src, alt: "" }, "", "lazy");
+        thumb.appendChild(picture);
+
+        thumb.addEventListener("click", () => {
+          state.photoIndex = idx;
+          renderViewer(true);
+          updateHash();
+          if (state.slideshowPlaying) resetSlideshowCycle();
+        });
+
+        el.filmstrip.appendChild(thumb);
+      });
+
+      const activeThumb = el.filmstrip.querySelector(".film-thumb.active");
+      if (activeThumb) {
+        activeThumb.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
+    }
+
+    function preloadAdjacent() {
+      const currentSet = PHOTO_SETS[state.setIndex];
+      const nextIndex = (state.photoIndex + 1) % currentSet.photos.length;
+      const urls = resolvePhotoUrls(currentSet.photos[nextIndex].src);
+      const activeSrc = el.img.currentSrc || "";
+      const pre = new Image();
+      if (activeSrc.endsWith(".jxl")) {
+        pre.src = urls.jxl;
+      } else if (activeSrc.endsWith(".webp")) {
+        pre.src = urls.webp;
+      } else {
+        pre.src = urls.jpg;
+      }
+    }
+
+    function stepPhoto(delta) {
+      const currentSet = PHOTO_SETS[state.setIndex];
+      const target = state.photoIndex + delta;
+
+      if (state.slideshowAllSets) {
+        if (target >= currentSet.photos.length) {
+          state.setIndex = (state.setIndex + 1) % PHOTO_SETS.length;
+          state.photoIndex = 0;
+        } else if (target < 0) {
+          state.setIndex = (state.setIndex - 1 + PHOTO_SETS.length) % PHOTO_SETS.length;
+          state.photoIndex = PHOTO_SETS[state.setIndex].photos.length - 1;
+        } else {
+          state.photoIndex = target;
         }
-        document.getElementById("album-cards").innerHTML = albumsHtml;
+      } else {
+        // Stay within the selected photo set and wrap cleanly
+        state.photoIndex = (target + currentSet.photos.length) % currentSet.photos.length;
+      }
 
-        // after attaching the photo albums to the DOM, we can attach the lightbox
-        for (let album of IMAGES) {
-          const className = titleToClassName(album.folderName);
-          document
-            .querySelector("#card-" + className + " button")
-            .addEventListener("click", function (e) {
-              // open the first image
-              const items = album.files.map(
-                (f) => `./img/${album.folderName}/${f.filename}`
-              );
-              SimpleLightbox.open({
-                items: items,
-              });
-            });
+      renderViewer(true);
+      updateHash();
+      if (state.slideshowPlaying) resetSlideshowCycle();
+    }
+
+    const ZOOM_SCALE = 1.9;
+
+    function resetZoom() {
+      state.zoomed = false;
+      el.imgWrap.classList.remove("zoomed", "dragging");
+      el.zoomBtn.classList.remove("active");
+      el.img.style.width = "";
+      el.img.style.height = "";
+      el.imgWrap.scrollLeft = 0;
+      el.imgWrap.scrollTop = 0;
+    }
+
+    function toggleZoom(clickEvent = null) {
+      if (state.zoomed) {
+        resetZoom();
+        return;
+      }
+
+      const rect = el.img.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+
+      // Determine focal point (clicked point on image, or center if triggered via button/key)
+      let ratioX = 0.5;
+      let ratioY = 0.5;
+      if (clickEvent && typeof clickEvent.clientX === "number") {
+        ratioX = Math.max(0, Math.min(1, (clickEvent.clientX - rect.left) / rect.width));
+        ratioY = Math.max(0, Math.min(1, (clickEvent.clientY - rect.top) / rect.height));
+      }
+
+      const zoomedWidth = Math.round(rect.width * ZOOM_SCALE);
+      const zoomedHeight = Math.round(rect.height * ZOOM_SCALE);
+
+      state.zoomed = true;
+      el.img.style.width = `${zoomedWidth}px`;
+      el.img.style.height = `${zoomedHeight}px`;
+      el.imgWrap.classList.add("zoomed");
+      el.zoomBtn.classList.add("active");
+
+      // Scroll to center on focal point
+      el.imgWrap.scrollLeft = Math.max(0, zoomedWidth * ratioX - el.imgWrap.clientWidth / 2);
+      el.imgWrap.scrollTop = Math.max(0, zoomedHeight * ratioY - el.imgWrap.clientHeight / 2);
+    }
+
+    /* =========================================================================
+       SLIDESHOW AUTO-PLAYBACK
+       ========================================================================= */
+    function startSlideshowPlayback() {
+      state.slideshowPlaying = true;
+      el.playBtn.classList.add("active");
+      el.playLabel.textContent = "Pause";
+      el.playIcon.innerHTML = '<rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>';
+      resetSlideshowCycle();
+    }
+
+    function resetSlideshowCycle() {
+      window.clearTimeout(state.slideshowTimer);
+      window.cancelAnimationFrame(state.slideshowRaf);
+      state.slideshowStart = performance.now();
+
+      function tick(now) {
+        if (!state.slideshowPlaying) return;
+        const pct = Math.min(100, ((now - state.slideshowStart) / SLIDESHOW_DURATION_MS) * 100);
+        el.progress.style.width = `${pct}%`;
+        if (pct < 100) {
+          state.slideshowRaf = window.requestAnimationFrame(tick);
+        }
+      }
+      state.slideshowRaf = window.requestAnimationFrame(tick);
+
+      state.slideshowTimer = window.setTimeout(() => {
+        if (state.slideshowPlaying) {
+          stepPhoto(1);
+        }
+      }, SLIDESHOW_DURATION_MS);
+    }
+
+    function stopSlideshowPlayback() {
+      state.slideshowPlaying = false;
+      window.clearTimeout(state.slideshowTimer);
+      window.cancelAnimationFrame(state.slideshowRaf);
+      el.progress.style.width = "0%";
+      el.playBtn.classList.remove("active");
+      el.playLabel.textContent = "Slideshow";
+      el.playIcon.innerHTML = '<polygon points="6 4 20 12 6 20 6 4"/>';
+    }
+
+    function toggleSlideshow() {
+      if (state.slideshowPlaying) {
+        stopSlideshowPlayback();
+      } else {
+        startSlideshowPlayback();
+      }
+    }
+
+    /* =========================================================================
+       SHAREABLE URL HASH (#set=holiday-eve&photo=2)
+       ========================================================================= */
+    function updateHash() {
+      const currentSet = PHOTO_SETS[state.setIndex];
+      const nextHash = `#set=${encodeURIComponent(currentSet.id)}&photo=${state.photoIndex + 1}`;
+      history.replaceState(null, "", nextHash);
+    }
+
+    function openFromHashIfPresent() {
+      const hash = window.location.hash;
+      if (!hash.startsWith("#set=")) return;
+      const params = new URLSearchParams(hash.slice(1));
+      const setId = params.get("set");
+      const photoNum = parseInt(params.get("photo") || "1", 10);
+      const foundIndex = PHOTO_SETS.findIndex((s) => s.id === setId);
+      if (foundIndex >= 0) {
+        openViewer(foundIndex, Math.max(0, photoNum - 1), false);
+      }
+    }
+
+    /* =========================================================================
+       EVENT LISTENERS (CLICK, KEYBOARD, TOUCH SWIPE)
+       ========================================================================= */
+    el.prevBtn.addEventListener("click", () => stepPhoto(-1));
+    el.nextBtn.addEventListener("click", () => stepPhoto(1));
+    el.closeBtn.addEventListener("click", closeViewer);
+    el.playBtn.addEventListener("click", toggleSlideshow);
+    el.zoomBtn.addEventListener("click", () => toggleZoom());
+
+    // Click-to-zoom and click-and-drag panning when zoomed
+    let isDraggingZoom = false;
+    let didDragZoom = false;
+    let dragStartX = 0;
+    let dragStartY = 0;
+    let dragStartScrollLeft = 0;
+    let dragStartScrollTop = 0;
+
+    el.img.addEventListener("mousedown", (e) => {
+      if (!state.zoomed || e.button !== 0) return;
+      isDraggingZoom = true;
+      didDragZoom = false;
+      dragStartX = e.clientX;
+      dragStartY = e.clientY;
+      dragStartScrollLeft = el.imgWrap.scrollLeft;
+      dragStartScrollTop = el.imgWrap.scrollTop;
+      el.imgWrap.classList.add("dragging");
+      e.preventDefault();
+    });
+
+    window.addEventListener("mousemove", (e) => {
+      if (!isDraggingZoom) return;
+      const dx = e.clientX - dragStartX;
+      const dy = e.clientY - dragStartY;
+      if (Math.abs(dx) > 4 || Math.abs(dy) > 4) {
+        didDragZoom = true;
+      }
+      el.imgWrap.scrollLeft = dragStartScrollLeft - dx;
+      el.imgWrap.scrollTop = dragStartScrollTop - dy;
+    });
+
+    window.addEventListener("mouseup", () => {
+      if (!isDraggingZoom) return;
+      isDraggingZoom = false;
+      el.imgWrap.classList.remove("dragging");
+    });
+
+    el.img.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (didDragZoom) {
+        didDragZoom = false;
+        return;
+      }
+      toggleZoom(e);
+    });
+
+    el.heroSlideshowHeaderBtn.addEventListener("click", () => openViewer(0, 0, true));
+
+    /* =========================================================================
+       PRIOR YEARS DROPDOWN (2025 - 2017)
+       ========================================================================= */
+    function initYearDropdown() {
+      function setOpen(open) {
+        el.yearDropdown.classList.toggle("open", open);
+        el.yearDropdownBtn.setAttribute("aria-expanded", String(open));
+      }
+
+      el.yearDropdownBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isOpen = el.yearDropdown.classList.contains("open");
+        setOpen(!isOpen);
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!el.yearDropdown.contains(e.target)) {
+          setOpen(false);
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && el.yearDropdown.classList.contains("open")) {
+          setOpen(false);
+          el.yearDropdownBtn.focus();
+        }
+      });
+    }
+
+    // Close when clicking dark background outside photo
+    el.viewerStage.addEventListener("click", (e) => {
+      if (e.target === el.viewerStage || e.target === el.imgWrap) closeViewer();
+    });
+
+    // Keyboard shortcuts
+    document.addEventListener("keydown", (e) => {
+      if (!state.viewerOpen) return;
+      if (e.key === "Escape") {
+        e.preventDefault();
+        closeViewer();
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault();
+        stepPhoto(1);
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        stepPhoto(-1);
+      } else if (e.key === "z" || e.key === "Z") {
+        e.preventDefault();
+        toggleZoom();
+      } else if (e.key === " ") {
+        e.preventDefault();
+        toggleSlideshow();
+      }
+    });
+
+    // Mobile swipe navigation
+    let touchStartX = 0;
+    let touchStartY = 0;
+    el.viewerStage.addEventListener(
+      "touchstart",
+      (e) => {
+        if (e.touches.length !== 1) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      },
+      { passive: true }
+    );
+
+    el.viewerStage.addEventListener(
+      "touchend",
+      (e) => {
+        if (!state.viewerOpen || state.zoomed || e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          stepPhoto(dx < 0 ? 1 : -1);
+        }
+      },
+      { passive: true }
+    );
+
+    /* =========================================================================
+       GENTLE AMBIENT SNOWFALL CANVAS
+       ========================================================================= */
+    function initSnowfall() {
+      const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+      const canvas = el.snowCanvas;
+      const ctx = canvas.getContext("2d");
+      let width = 0;
+      let height = 0;
+      let flakes = [];
+      let rafId = null;
+
+      function resize() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+        const count = Math.min(60, Math.max(24, Math.floor(width / 26)));
+        flakes = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          r: 1.2 + Math.random() * 2.4,
+          vy: 0.25 + Math.random() * 0.55,
+          vx: (Math.random() - 0.5) * 0.35,
+          phase: Math.random() * Math.PI * 2,
+          alpha: 0.25 + Math.random() * 0.45
+        }));
+      }
+
+      function draw() {
+        if (!state.snowEnabled) {
+          ctx.clearRect(0, 0, width, height);
+          rafId = null;
+          return;
+        }
+        ctx.clearRect(0, 0, width, height);
+        for (const f of flakes) {
+          f.phase += 0.01;
+          f.y += f.vy;
+          f.x += f.vx + Math.sin(f.phase) * 0.25;
+          if (f.y > height + 6) {
+            f.y = -6;
+            f.x = Math.random() * width;
+          }
+          if (f.x > width + 6) f.x = -6;
+          if (f.x < -6) f.x = width + 6;
+
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(184, 155, 114, ${f.alpha * 0.55})`;
+          ctx.fill();
+        }
+        rafId = window.requestAnimationFrame(draw);
+      }
+
+      function updateSnowUI() {
+        const prefersReduced = reducedMotionQuery.matches;
+        // Show the toggle button ONLY when the browser prefers reduced motion
+        el.snowToggleBtn.hidden = !prefersReduced;
+        el.snowToggleBtn.classList.toggle("active", state.snowEnabled);
+        el.snowToggleBtn.setAttribute("aria-pressed", String(state.snowEnabled));
+        canvas.classList.toggle("hidden", !state.snowEnabled);
+        if (state.snowEnabled && !rafId) {
+          draw();
         }
       }
 
-      
-      function buildFolder(folder, description, date, files) {
-        return { folderName: folder, description: description, date: date, files: files}
+      function syncMotionPreference() {
+        state.snowEnabled = !reducedMotionQuery.matches;
+        updateSnowUI();
       }
 
-      function buildImg(path, description) {
-        return { filename: path, description: description || '' };
+      el.snowToggleBtn.addEventListener("click", () => {
+        state.snowEnabled = !state.snowEnabled;
+        updateSnowUI();
+      });
+
+      if (typeof reducedMotionQuery.addEventListener === "function") {
+        reducedMotionQuery.addEventListener("change", syncMotionPreference);
       }
 
-      const IMAGES = [
+      window.addEventListener("resize", resize);
+      resize();
+      syncMotionPreference();
+    }
 
-        buildFolder("2023_12_firehouse", "Firehouse visit", "Dec 2023", [
-          buildImg("IMG_2066.heif.jpg", ""),
-          buildImg("IMG_2110.heif.jpg", ""),
-          buildImg("IMG_2113.heif.jpg", ""),
-          buildImg("IMG_2120.heif.jpg", ""),
-        ]),
-
-        buildFolder("2023_12_holiday_photos", "Holiday Parties", "Dec 2023", [
-          buildImg("IMG_2188.heif.jpg", ""),
-          buildImg("20231231_183945.jpg", ""),
-          buildImg("IMG_2313.heif.jpg", ""),
-          buildImg("PXL_20240101_010832359.PORTRAIT_Original.jpg", ""),
-        ]),
-
-        buildFolder("2024_01_swimming_and_zoo", "New Weekly Activities", "Q1 2024", [
-          buildImg("20240111_121858.jpg", ""),
-          buildImg("20240111_130608.jpg", ""),
-          buildImg("20240115_141259.jpg", ""),
-          buildImg("20240118_134233.jpg", ""),
-          buildImg("20240125_155047.jpg", ""),
-          buildImg("20240127_140637.jpg", ""),
-          buildImg("20240127_141207.jpg", ""),
-          buildImg("20240127_142734(0).jpg", ""),
-          buildImg("IMG_2590.heif.jpg", ""),
-          buildImg("IMG_2593.heif.jpg", ""),
-          buildImg("20240104_154145.jpg", ""),
-          buildImg("20240108_132734.jpg", ""),
-          buildImg("20240108_141934.jpg", ""),
-        ]),
-
-        buildFolder("2024_02_food", "Trying real food", "Feb onwards", [
-          buildImg("20240128_154904.jpg", ""),
-          buildImg("20240128_154940.jpg", ""),
-          buildImg("20240306_115717.jpg", ""),
-          buildImg("20240306_115723_Original(1).jpg", ""),
-          buildImg("20240309_175938.jpg", ""),
-          buildImg("20240309_180151.jpg", ""),
-          buildImg("IMG_2776.heif.jpg", ""),
-          buildImg("IMG_2917.heif.jpg", ""),
-        ]),
-
-        buildFolder("2024_03_i_love_dasher", "I ❤️ Dasher", "", [
-          buildImg("IMG_2905.heif.jpg", ""),
-          buildImg("IMG_3588.mov", ""),
-        ]),
-
-        buildFolder("2024_04_daycare", "Starting daycare", "April 2024", [
-          buildImg("2024-03-26_23_39_31.898000(1).jpg", ""),
-          buildImg("2024-03-27_20_46_33.253000(1).jpg", ""),
-          buildImg("2024-03-28_20_34_28.899000(1).jpg", ""),
-          buildImg("2024-04-10_19_42_37.968000.jpg", ""),
-          buildImg("2024-08-07_17_51_10.216000.jpg", ""),
-          buildImg("20240402_parker_music2(1).jpg", ""),
-          buildImg("IMG_20240402_170234943.jpg", ""),
-        ]),
-
-        buildFolder("2024_04_easter", "Easter", "", [
-          buildImg("IMG_2969.heif.jpg", ""),
-          buildImg("IMG_2976.heif.jpg", ""),
-          buildImg("IMG_2985.heif.jpg", ""),
-          buildImg("IMG_3307.heif.jpg", ""),
-          buildImg("IMG_3337.heif.jpg", ""),
-        ]),
-
-        buildFolder("2024_05_gymnastics", "Gymnastic classes", "started in May", [
-          buildImg("20240526_083419.jpg", ""),
-          buildImg("20240526_084214.jpg", ""),
-          buildImg("20240526_084222(0).jpg", ""),
-          buildImg("20240526_085246.jpg", ""),
-          buildImg("20240609_084535.jpg", ""),
-        ]),
-
-        buildFolder("2024_06_carmel_wedding", "Monterey & Carmel Wedding", "June 2024", [
-          buildImg("20240629_171745.jpg", ""),
-          buildImg("20240629_190628.jpg", ""),
-          buildImg("20240629_190735.jpg", ""),
-          buildImg("IMG_3499.heif.jpg", ""),
-          buildImg("IMG_3502.heif.jpg", ""),
-          buildImg("IMG_3503.heif.jpg", ""),
-          buildImg("IMG_3509.heif.jpg", ""),
-        ]),
-
-        buildFolder("2024_07_giants_game", "Giants baseball game", "July 2024", [
-          buildImg("IMG_1262.heif.jpg", ""),
-          buildImg("IMG_1266.heif.jpg", ""),
-          buildImg("IMG_1281.heif.jpg", ""),
-          buildImg("IMG_3731.heif.jpg", ""),
-        ]),
-
-        buildFolder("2024_08_birthday", "Parker 1st birthday", "Aug 2024", [
-          buildImg("20240813_190635.jpg", ""),
-          buildImg("20240817_121535.jpg", ""),
-          buildImg("IMG_3839.heif.jpg", ""),
-          buildImg("IMG_6046.heif.jpg", ""),
-          buildImg("IMG_6082.jpg", ""),
-          buildImg("IMG_6085.jpg", ""),
-          buildImg("IMG_7713.heif.jpg", ""),
-        ]),
-
-        buildFolder("2024_09_camping", "Camping trip 🏕️", "Sept 2024", [
-          buildImg("20240906_182551.jpg", ""),
-          buildImg("20240906_182855.jpg", ""),
-          buildImg("20240907_123131.jpg", ""),
-          buildImg("20240907_141213.jpg", ""),
-          buildImg("20240907_141445(1).jpg", ""),
-          buildImg("20240907_150753.jpg", ""),
-          buildImg("IMG_3920.heif.jpg", ""),
-          buildImg("IMG_3946(1).heif.jpg", ""),
-          buildImg("IMG_3960(1).heif.jpg", ""),
-          buildImg("IMG_3968.heif.jpg", ""),
-        ]),
-
-        buildFolder("2024_10_halloween", "Halloween", "Oct 2024", [
-          buildImg("20241031_174405.jpg", ""),
-          buildImg("20241031_174444.jpg", ""),
-          buildImg("IMG_4236.heif.jpg", ""),
-          buildImg("IMG_6219.heif.jpg", ""),
-          buildImg("IMG_6220.heif.jpg", ""),
-          buildImg("IMG_6222.heic.jpg", ""),
-        ]),
-
-        buildFolder("2024_11_disney", "Disneyland!", "Nov 2024", [
-          buildImg("20241112_173620.jpg", ""),
-          buildImg("20241112_173626.jpg", ""),
-          buildImg("20241113_070909.jpg", ""),
-          buildImg("20241113_075238_Original.jpg", ""),
-          buildImg("20241113_101057.jpg", ""),
-          buildImg("20241113_103237.jpg", ""),
-          buildImg("20241115_103132.jpg", ""),
-          buildImg("20241115_103809.jpg", ""),
-          buildImg("IMG_4307.heif.jpg", ""),
-          buildImg("IMG_4309.heif.jpg", ""),
-          buildImg("IMG_4314.heif.jpg", ""),
-          buildImg("IMG_4319.heif.jpg", ""),
-          buildImg("IMG_4331.heif.jpg", ""),
-          buildImg("IMG_4335.jpg", ""),
-          buildImg("IMG_4337.jpg", ""),
-          buildImg("IMG_4339.heif.jpg", ""),
-          buildImg("IMG_4346.heif.jpg", ""),
-          buildImg("IMG_4364.heif.jpg", ""),
-          buildImg("IMG_4375.heif.jpg", ""),
-          buildImg("IMG_4379.heif.jpg", ""),
-        ]),
-
-      ];
-
-      renderImages();
-    </script>
-  </body>
+    /* =========================================================================
+       BOOT
+       ========================================================================= */
+    renderSets();
+    initYearDropdown();
+    initSnowfall();
+    openFromHashIfPresent();
+  </script>
+</body>
 </html>
