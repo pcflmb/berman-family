@@ -12,34 +12,34 @@ var yearEvents = [
   // start in RWC
   [-100, -100, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "", []],
   [-10, 5, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "We spent new years relaxing in RWC with friends", [
-    '/img/2018/newyears/IMG_8361.JPG', '/img/2018/newyears/IMG_8364.jpeg', '/img/2018/newyears/IMG_8367.jpeg', '/img/2018/newyears/IMG_8581.JPG', '/img/2018/newyears/prep_for_wine_party.jpg', '/img/2018/newyears/BNL_0039.JPG', 
+    '/img/2018/newyears/IMG_8361.webp', '/img/2018/newyears/IMG_8364.webp', '/img/2018/newyears/IMG_8367.webp', '/img/2018/newyears/IMG_8581.webp', '/img/2018/newyears/prep_for_wine_party.webp', '/img/2018/newyears/BNL_0039.webp', 
   ]],
 
   // Lauren Birthday
   [5, 15, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "For Lauren's birthday we went to a speakeasy theater after dinner on the water", [
-    '/img/2018/speakeasy/IMG_8606.JPG', '/img/2018/speakeasy/good_1.jpg', '/img/2018/speakeasy/costume_1.jpg', '/img/2018/speakeasy/costume_2.jpg', '/img/2018/speakeasy/inside_1.jpg', '/img/2018/speakeasy/speakeasy_pt2.jpg', 
+    '/img/2018/speakeasy/IMG_8606.webp', '/img/2018/speakeasy/good_1.webp', '/img/2018/speakeasy/costume_1.webp', '/img/2018/speakeasy/costume_2.webp', '/img/2018/speakeasy/inside_1.webp', '/img/2018/speakeasy/speakeasy_pt2.webp', 
   ]],
 
   // visit Oliver & Alyse - ???
   [18, 24, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "Then we headed down to San Diego to visit some friends", [
-    '/img/2018/alyseolivervisit/IMG_0078.jpeg', '/img/2018/alyseolivervisit/IMG_0068.jpeg', '/img/2018/alyseolivervisit/IMG_0086.jpeg', 
+    '/img/2018/alyseolivervisit/IMG_0078.webp', '/img/2018/alyseolivervisit/IMG_0068.webp', '/img/2018/alyseolivervisit/IMG_0086.webp', 
   ]],
   [24, 30, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "Then we headed down to San Diego to visit some friends", [
-    '/img/2018/alyseolivervisit/IMG_0078.jpeg', '/img/2018/alyseolivervisit/IMG_0068.jpeg', '/img/2018/alyseolivervisit/IMG_0086.jpeg', 
+    '/img/2018/alyseolivervisit/IMG_0078.webp', '/img/2018/alyseolivervisit/IMG_0068.webp', '/img/2018/alyseolivervisit/IMG_0086.webp', 
   ]],
   [30, 36, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "Then we headed down to San Diego to visit some friends", [
-    '/img/2018/alyseolivervisit/IMG_0078.jpeg', '/img/2018/alyseolivervisit/IMG_0068.jpeg', '/img/2018/alyseolivervisit/IMG_0086.jpeg', 
+    '/img/2018/alyseolivervisit/IMG_0078.webp', '/img/2018/alyseolivervisit/IMG_0068.webp', '/img/2018/alyseolivervisit/IMG_0086.webp', 
   ]],
 
   // ski in feb
   [36, 42, [-122.2364, 37.4852], [-120.1210934, 39.2745678], null, "After a few big snow storms we went skiing in Tahoe", [
-    '/img/2018/skiing/0.jpg', '/img/2018/skiing/1.jpg', '/img/2018/skiing/2.jpg', '/img/2018/skiing/3.jpg', '/img/2018/skiing/4.jpg',
+    '/img/2018/skiing/0.webp', '/img/2018/skiing/1.webp', '/img/2018/skiing/2.webp', '/img/2018/skiing/3.webp', '/img/2018/skiing/4.webp',
   ]],
   [42, 50, [-120.1210934, 39.2745678], [-120.1210934, 39.2745678], null, "After a few big snow storms we went skiing in Tahoe", [
-    '/img/2018/skiing/0.jpg', '/img/2018/skiing/1.jpg', '/img/2018/skiing/2.jpg', '/img/2018/skiing/3.jpg', '/img/2018/skiing/4.jpg',
+    '/img/2018/skiing/0.webp', '/img/2018/skiing/1.webp', '/img/2018/skiing/2.webp', '/img/2018/skiing/3.webp', '/img/2018/skiing/4.webp',
   ]],
   [50, 56, [-120.1210934, 39.2745678], [-122.2364, 37.4852], null, "After a few big snow storms we went skiing in Tahoe", [
-    '/img/2018/skiing/0.jpg', '/img/2018/skiing/1.jpg', '/img/2018/skiing/2.jpg', '/img/2018/skiing/3.jpg', '/img/2018/skiing/4.jpg',
+    '/img/2018/skiing/0.webp', '/img/2018/skiing/1.webp', '/img/2018/skiing/2.webp', '/img/2018/skiing/3.webp', '/img/2018/skiing/4.webp',
   ]],
 
   // house search
@@ -47,47 +47,47 @@ var yearEvents = [
 
   // easter with Jeff & family - April 1
   [90, 99, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "Easter with the family", [
-    '/img/2018/easter/IMG_0298.jpeg', '/img/2018/easter/IMG_0282.jpeg', '/img/2018/easter/IMG_0284.JPG', '/img/2018/easter/IMG_0281.JPG', 
+    '/img/2018/easter/IMG_0298.webp', '/img/2018/easter/IMG_0282.webp', '/img/2018/easter/IMG_0284.webp', '/img/2018/easter/IMG_0281.webp', 
   ]],
 
   // wine tasting weekend - memorial day weekend???
   [135, 145, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "We spent memorial day weekend wine tasting in Sonoma", [
-    '/img/2018/maywinetaste/BNL_0046.JPG', '/img/2018/maywinetaste/IMG_0754.jpeg', '/img/2018/maywinetaste/IMG_0756.jpeg', '/img/2018/maywinetaste/IMG_0762.jpeg', '/img/2018/maywinetaste/IMG_0766.jpeg', '/img/2018/maywinetaste/IMG_0767.jpeg', '/img/2018/maywinetaste/IMG_0782.jpeg', '/img/2018/maywinetaste/IMG_0785.jpeg', '/img/2018/maywinetaste/IMG_0788.jpeg', '/img/2018/maywinetaste/IMG_0790.jpeg', '/img/2018/maywinetaste/IMG_0792.jpeg', '/img/2018/maywinetaste/IMG_0797.jpeg', '/img/2018/maywinetaste/IMG_0802.jpeg', '/img/2018/maywinetaste/IMG_0804.jpeg', '/img/2018/maywinetaste/IMG_0809.jpeg', 
+    '/img/2018/maywinetaste/BNL_0046.webp', '/img/2018/maywinetaste/IMG_0754.webp', '/img/2018/maywinetaste/IMG_0756.webp', '/img/2018/maywinetaste/IMG_0762.webp', '/img/2018/maywinetaste/IMG_0766.webp', '/img/2018/maywinetaste/IMG_0767.webp', '/img/2018/maywinetaste/IMG_0782.webp', '/img/2018/maywinetaste/IMG_0785.webp', '/img/2018/maywinetaste/IMG_0788.webp', '/img/2018/maywinetaste/IMG_0790.webp', '/img/2018/maywinetaste/IMG_0792.webp', '/img/2018/maywinetaste/IMG_0797.webp', '/img/2018/maywinetaste/IMG_0802.webp', '/img/2018/maywinetaste/IMG_0804.webp', '/img/2018/maywinetaste/IMG_0809.webp', 
   ]],
 
   // oliver & alyse wedding - ??
   [150, 161, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "A few weeks later, we partied with Alyse and Oliver at their wedding!", [
-    '/img/2018/alyseoliverwedding/IMG_0935.jpeg', '/img/2018/alyseoliverwedding/IMG_0936.jpeg', '/img/2018/alyseoliverwedding/IMG_0948.JPG', '/img/2018/alyseoliverwedding/wings.jpg', '/img/2018/alyseoliverwedding/IMG_0978.jpeg', '/img/2018/alyseoliverwedding/IMG_0985.jpeg', '/img/2018/alyseoliverwedding/IMG_0998.jpeg', '/img/2018/alyseoliverwedding/IMG_1053.JPG',
+    '/img/2018/alyseoliverwedding/IMG_0935.webp', '/img/2018/alyseoliverwedding/IMG_0936.webp', '/img/2018/alyseoliverwedding/IMG_0948.webp', '/img/2018/alyseoliverwedding/wings.webp', '/img/2018/alyseoliverwedding/IMG_0978.webp', '/img/2018/alyseoliverwedding/IMG_0985.webp', '/img/2018/alyseoliverwedding/IMG_0998.webp', '/img/2018/alyseoliverwedding/IMG_1053.webp',
   ]],
 
   // verve tournament in Tahoe
   [165, 175, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "Then we roadtripped to Tahoe to coach a lacrosse tournament", [
-    '/img/2018/vervetournament/IMG_1093.jpeg', '/img/2018/vervetournament/IMG_1076.jpeg', '/img/2018/vervetournament/IMG_1080.jpeg',
+    '/img/2018/vervetournament/IMG_1093.webp', '/img/2018/vervetournament/IMG_1076.webp', '/img/2018/vervetournament/IMG_1080.webp',
   ]],
 
   // 4th of July in Fremont - 4th July
   [178, 189, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "We celebrated the 4th of July 🇺🇸", [
-    '/img/2018/4thjuly/IMG_1253.jpeg', '/img/2018/4thjuly/IMG_1257.jpeg', '/img/2018/4thjuly/IMG_1311.jpeg', '/img/2018/4thjuly/IMG_1320.jpeg', 
+    '/img/2018/4thjuly/IMG_1253.webp', '/img/2018/4thjuly/IMG_1257.webp', '/img/2018/4thjuly/IMG_1311.webp', '/img/2018/4thjuly/IMG_1320.webp', 
   ]],
 
   // bastille day - 
   [189, 196, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "Then we celebrated Bastille day in Sonoma", [
-    '/img/2018/bastilleday/IMG_1405.jpeg', '/img/2018/bastilleday/IMG_1415.jpeg', '/img/2018/bastilleday/IMG_1419.jpeg', 
+    '/img/2018/bastilleday/IMG_1405.webp', '/img/2018/bastilleday/IMG_1415.webp', '/img/2018/bastilleday/IMG_1419.webp', 
   ]],
   
   // bought our home!!! - middle of July
   [196, 203, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "We officialy purchased on our new home in Pacifica!", [
-    '/img/2018/newhome/IMG_1422.PNG', '/img/2018/newhome/IMG_1423.PNG', '/img/2018/newhome/IMG_1424.PNG', '/img/2018/newhome/IMG_1425.PNG', '/img/2018/newhome/IMG_1426.PNG', '/img/2018/newhome/IMG_1430.PNG', '/img/2018/newhome/IMG_1431.PNG', '/img/2018/newhome/IMG_1432.PNG', '/img/2018/newhome/IMG_1433.PNG', '/img/2018/newhome/IMG_1434.PNG', '/img/2018/newhome/IMG_1435.PNG', '/img/2018/newhome/IMG_1436.PNG', '/img/2018/newhome/IMG_1437.PNG', '/img/2018/newhome/IMG_1438.PNG', '/img/2018/newhome/IMG_1439.PNG', '/img/2018/newhome/IMG_1440.PNG', '/img/2018/newhome/IMG_1441.PNG', '/img/2018/newhome/IMG_1442.PNG', '/img/2018/newhome/IMG_1443.PNG', '/img/2018/newhome/IMG_1444.PNG', '/img/2018/newhome/IMG_1445.PNG', '/img/2018/newhome/IMG_1720.jpeg', '/img/2018/newhome/IMG_1725.jpeg', '/img/2018/newhome/polar.jpg', 
+    '/img/2018/newhome/IMG_1422.webp', '/img/2018/newhome/IMG_1423.webp', '/img/2018/newhome/IMG_1424.webp', '/img/2018/newhome/IMG_1425.webp', '/img/2018/newhome/IMG_1426.webp', '/img/2018/newhome/IMG_1430.webp', '/img/2018/newhome/IMG_1431.webp', '/img/2018/newhome/IMG_1432.webp', '/img/2018/newhome/IMG_1433.webp', '/img/2018/newhome/IMG_1434.webp', '/img/2018/newhome/IMG_1435.webp', '/img/2018/newhome/IMG_1436.webp', '/img/2018/newhome/IMG_1437.webp', '/img/2018/newhome/IMG_1438.webp', '/img/2018/newhome/IMG_1439.webp', '/img/2018/newhome/IMG_1440.webp', '/img/2018/newhome/IMG_1441.webp', '/img/2018/newhome/IMG_1442.webp', '/img/2018/newhome/IMG_1443.webp', '/img/2018/newhome/IMG_1444.webp', '/img/2018/newhome/IMG_1445.webp', '/img/2018/newhome/IMG_1720.webp', '/img/2018/newhome/IMG_1725.webp', '/img/2018/newhome/polar.webp', 
   ]],
 
   // floating in Tahoe - end of July
   [203, 215, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "To finish the summer strong, we went floating down the Tahoe river", [
-    '/img/2018/floating/0.JPG', '/img/2018/floating/IMG_0001.JPG', '/img/2018/floating/IMG_0018.JPG', '/img/2018/floating/IMG_0029.jpeg', '/img/2018/floating/IMG_0031.JPG', '/img/2018/floating/IMG_0038.JPG', '/img/2018/floating/IMG_0043.JPG', '/img/2018/floating/IMG_0047.JPG', '/img/2018/floating/IMG_0052.JPG', '/img/2018/floating/IMG_1459.jpeg', '/img/2018/floating/IMG_1477.jpeg', 
+    '/img/2018/floating/0.webp', '/img/2018/floating/IMG_0001.webp', '/img/2018/floating/IMG_0018.webp', '/img/2018/floating/IMG_0029.webp', '/img/2018/floating/IMG_0031.webp', '/img/2018/floating/IMG_0038.webp', '/img/2018/floating/IMG_0043.webp', '/img/2018/floating/IMG_0047.webp', '/img/2018/floating/IMG_0052.webp', '/img/2018/floating/IMG_1459.webp', '/img/2018/floating/IMG_1477.webp', 
   ]],
 
   // camping with the Perry's - early Sept??
   [215, 225, [-122.2364, 37.4852], [-122.2364, 37.4852], null, "...and went camping a few weeks later in Soda Springs", [
-    '/img/2018/camping/IMG_1597.jpeg', '/img/2018/camping/forest.jpg', '/img/2018/camping/IMG_1600.jpeg', '/img/2018/camping/IMG_1607.jpeg', '/img/2018/camping/IMG_1613.jpeg', '/img/2018/camping/IMG_1632.jpeg', '/img/2018/camping/IMG_1645.jpeg', '/img/2018/camping/IMG_1657.jpeg', '/img/2018/camping/IMG_1674.jpeg', 
+    '/img/2018/camping/IMG_1597.webp', '/img/2018/camping/forest.webp', '/img/2018/camping/IMG_1600.webp', '/img/2018/camping/IMG_1607.webp', '/img/2018/camping/IMG_1613.webp', '/img/2018/camping/IMG_1632.webp', '/img/2018/camping/IMG_1645.webp', '/img/2018/camping/IMG_1657.webp', '/img/2018/camping/IMG_1674.webp', 
   ]],
 
   // chris & aaron engagement party
