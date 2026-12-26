@@ -1213,7 +1213,6 @@
       <div class="viewer-image-wrap" id="viewer-image-wrap">
         <picture class="viewer-picture" id="viewer-picture">
           <source id="viewer-source-jxl" srcset="" type="image/jxl" />
-          <source id="viewer-source-webp" srcset="" type="image/webp" />
           <img class="viewer-img" id="viewer-img" src="" alt="" title="Click to toggle zoom" />
         </picture>
       </div>
@@ -1244,11 +1243,11 @@
      * =========================================================================
      * HOW TO ADD OR EDIT PHOTOS
      * =========================================================================
-     * 1. Place each photo in `img/2026/<set-folder>/` in three formats:
-     *    `.jxl` (JPEG XL), `.webp` (WebP), and `.jpg` (plain JPEG fallback).
+     * 1. Place each photo in `img/2026/<set-folder>/` in two formats:
+     *    `.jxl` (JPEG XL) and `.webp` (WebP fallback).
      * 2. Edit the `PHOTO_SETS` list below — each photo's `src` is loaded
      *    automatically from `img/2026/` via a `<picture>` element preferring
-     *    JPEG XL -> WebP -> JPEG. You do not need to include `img/2026/` or
+     *    JPEG XL -> WebP. You do not need to include `img/2026/` or
      *    a file extension (e.g., `"family-photos/lauren-and-brendan-01"`).
      * 3. Add, remove, or reorder sets and photos freely. `caption` is optional.
      * =========================================================================
@@ -1256,11 +1255,11 @@
     const PHOTO_BASE_PATH = "img/2026/";
 
     function resolvePhotoUrls(src) {
-      if (!src) return { jxl: "", webp: "", jpg: "" };
+      if (!src) return { jxl: "", webp: "" };
       let clean = src.trim();
       if (/^(https?:\/\/|\/|data:)/.test(clean)) {
         const base = clean.replace(/\.(jxl|webp|jpe?g)$/i, "");
-        return { jxl: `${base}.jxl`, webp: `${base}.webp`, jpg: `${base}.jpg` };
+        return { jxl: `${base}.jxl`, webp: `${base}.webp` };
       }
       clean = clean.replace(/^\.?\//, "");
       if (clean.startsWith(PHOTO_BASE_PATH)) {
@@ -1269,8 +1268,7 @@
       const base = `${PHOTO_BASE_PATH}${clean.replace(/\.(jxl|webp|jpe?g)$/i, "")}`;
       return {
         jxl: `${base}.jxl`,
-        webp: `${base}.webp`,
-        jpg: `${base}.jpg`
+        webp: `${base}.webp`
       };
     }
 
@@ -1283,13 +1281,8 @@
       sourceJxl.type = "image/jxl";
       picture.appendChild(sourceJxl);
 
-      const sourceWebp = document.createElement("source");
-      sourceWebp.srcset = urls.webp;
-      sourceWebp.type = "image/webp";
-      picture.appendChild(sourceWebp);
-
       const img = document.createElement("img");
-      img.src = urls.jpg;
+      img.src = urls.webp;
       img.alt = photo.alt || photo.caption || fallbackAlt || "";
       if (loading) img.loading = loading;
       picture.appendChild(img);
@@ -1485,13 +1478,37 @@
           {
             "src": "baby-callan/20261219_172358",
             "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_9537",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_9573",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_9645",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_9668",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_9681",
+            "alt": "Welcome Baby Callan — First Year"
+          },
+          {
+            "src": "baby-callan/img_9698",
+            "alt": "Welcome Baby Callan — First Year"
           }
         ]
       },
       {
         "id": "house-construction",
         "title": "House Remodel & Construction",
-        "date": "February – Fall 2026",
+        "date": "February – December 2026",
         "location": "Pacifica",
         "description": "Watching our home transform all year—from moving boxes and stripping down to the studs to framing a brand-new second story.",
         "photos": [
@@ -1522,6 +1539,14 @@
           {
             "src": "house-construction/img_1682",
             "alt": "House Remodel & Construction"
+          },
+          {
+            "src": "house-construction/20261212_142525",
+            "alt": "House Remodel & Construction"
+          },
+          {
+            "src": "house-construction/20261212_142551",
+            "alt": "House Remodel & Construction"
           }
         ]
       },
@@ -1545,11 +1570,15 @@
             "alt": "Lake Tahoe Ski Trip"
           },
           {
-            "src": "tahoe-skiing/20260304_113214",
+            "src": "tahoe-skiing/20260304_113216",
             "alt": "Lake Tahoe Ski Trip"
           },
           {
-            "src": "tahoe-skiing/20260304_113216",
+            "src": "tahoe-skiing/img_3500",
+            "alt": "Lake Tahoe Ski Trip"
+          },
+          {
+            "src": "tahoe-skiing/img_3527",
             "alt": "Lake Tahoe Ski Trip"
           }
         ]
@@ -1655,6 +1684,18 @@
           {
             "src": "easter/img_7568",
             "alt": "Easter Sunday"
+          },
+          {
+            "src": "easter/img_7555",
+            "alt": "Easter Sunday"
+          },
+          {
+            "src": "easter/img_7556",
+            "alt": "Easter Sunday"
+          },
+          {
+            "src": "easter/20260405_183413",
+            "alt": "Easter Sunday"
           }
         ]
       },
@@ -1676,13 +1717,21 @@
           {
             "src": "giants-game/20260523_143108",
             "alt": "San Francisco Giants Game"
+          },
+          {
+            "src": "giants-game/20260523_133050",
+            "alt": "San Francisco Giants Game"
+          },
+          {
+            "src": "giants-game/20260523_133120",
+            "alt": "San Francisco Giants Game"
           }
         ]
       },
       {
         "id": "little-moments",
         "title": "Everyday & Preschool Moments",
-        "date": "March – July 2026",
+        "date": "All Year 2026",
         "location": "Home & Preschool",
         "description": "Twilight window views in the apartment, kitchen helpers, spring portraits, and snack-time giggles with friends.",
         "photos": [
@@ -1709,6 +1758,42 @@
           {
             "src": "little-moments/img_8051",
             "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/img_6369",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/img_6377",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/img_9560",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/20261108_164050",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/20261108_164525",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/20261108_171249",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/img_9712",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/img_5225",
+            "alt": "Everyday & Preschool Moments"
+          },
+          {
+            "src": "little-moments/20261225_174913",
+            "alt": "Everyday & Preschool Moments"
           }
         ]
       },
@@ -1725,10 +1810,6 @@
           },
           {
             "src": "fourth-of-july/20260704_130820",
-            "alt": "Fourth of July"
-          },
-          {
-            "src": "fourth-of-july/20260704_183619-0",
             "alt": "Fourth of July"
           },
           {
@@ -1896,10 +1977,6 @@
             "alt": "Nightfall at Filoli"
           },
           {
-            "src": "filoli-nightfall/20260926_201909",
-            "alt": "Nightfall at Filoli"
-          },
-          {
             "src": "filoli-nightfall/20260926_201911",
             "alt": "Nightfall at Filoli"
           },
@@ -1929,10 +2006,6 @@
           },
           {
             "src": "filoli-nightfall/20260926_210249",
-            "alt": "Nightfall at Filoli"
-          },
-          {
-            "src": "filoli-nightfall/20260926_211054",
             "alt": "Nightfall at Filoli"
           },
           {
@@ -2027,15 +2100,23 @@
             "alt": "Pumpkin Carving & Halloween"
           },
           {
-            "src": "halloween/20261031_183222",
-            "alt": "Pumpkin Carving & Halloween"
-          },
-          {
             "src": "halloween/20261031_183234",
             "alt": "Pumpkin Carving & Halloween"
           },
           {
             "src": "halloween/20261031_184501",
+            "alt": "Pumpkin Carving & Halloween"
+          },
+          {
+            "src": "halloween/fullsizerender",
+            "alt": "Pumpkin Carving & Halloween"
+          },
+          {
+            "src": "halloween/img_9492",
+            "alt": "Pumpkin Carving & Halloween"
+          },
+          {
+            "src": "halloween/img_9509",
             "alt": "Pumpkin Carving & Halloween"
           }
         ]
@@ -2069,7 +2150,6 @@
       setMeta: document.getElementById("viewer-set-meta"),
       counter: document.getElementById("viewer-counter"),
       sourceJxl: document.getElementById("viewer-source-jxl"),
-      sourceWebp: document.getElementById("viewer-source-webp"),
       img: document.getElementById("viewer-img"),
       imgWrap: document.getElementById("viewer-image-wrap"),
       captionOverlay: document.getElementById("viewer-caption-overlay"),
@@ -2226,12 +2306,11 @@
       // Reset zoom on image change
       resetZoom();
 
-      // Crossfade photo (preferring JPEG XL -> WebP -> JPEG via <picture>)
+      // Crossfade photo (preferring JPEG XL -> WebP via <picture>)
       const urls = resolvePhotoUrls(photo.src);
       const applySources = () => {
         el.sourceJxl.srcset = urls.jxl;
-        el.sourceWebp.srcset = urls.webp;
-        el.img.src = urls.jpg;
+        el.img.src = urls.webp;
         el.img.alt = photo.alt || photo.caption || currentSet.title;
         el.img.classList.remove("fading");
       };
@@ -2292,13 +2371,7 @@
       const urls = resolvePhotoUrls(currentSet.photos[nextIndex].src);
       const activeSrc = el.img.currentSrc || "";
       const pre = new Image();
-      if (activeSrc.endsWith(".jxl")) {
-        pre.src = urls.jxl;
-      } else if (activeSrc.endsWith(".webp")) {
-        pre.src = urls.webp;
-      } else {
-        pre.src = urls.jpg;
-      }
+      pre.src = activeSrc.endsWith(".jxl") ? urls.jxl : urls.webp;
     }
 
     function stepPhoto(delta) {
