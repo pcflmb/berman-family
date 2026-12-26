@@ -31,11 +31,41 @@
 
     <link href="https://fonts.googleapis.com/css?family=Lora|Source+Sans+Pro:700" rel="stylesheet">
 	<link rel="stylesheet" type="text/css" href="dist/normalize.css" />
-    <link rel="stylesheet" type="text/css" href="dist/style.2017.css" />
+    <link rel="stylesheet" type="text/css" href="dist/style.2017.css?v=2" />
     <link rel="stylesheet" type="text/css" href="dist/halkaBox.min.css" />
 </head>
 
 <body>
+    <nav class="map-nav" aria-label="Year navigation">
+        <a href="/2026" class="map-nav-brand">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+            </svg>
+            <span>berman.family</span>
+        </a>
+        <div class="map-nav-links">
+            <a href="/2026" class="map-nav-link">2026</a>
+            <a href="/2025" class="map-nav-link hide-sm">2025</a>
+            <a href="/2019" class="map-nav-link hide-sm">2019</a>
+            <div class="map-nav-dropdown">
+                <button type="button" class="map-nav-trigger">2018 ▾</button>
+                <div class="map-nav-menu">
+                    <a href="/2026">2026</a>
+                    <a href="/2025">2025</a>
+                    <a href="/2024">2024</a>
+                    <a href="/2023">2023</a>
+                    <a href="/2022">2022</a>
+                    <a href="/2021">2021</a>
+                    <a href="/2020">2020</a>
+                    <a href="/donations2020">Donations 2020</a>
+                    <a href="/2019">2019</a>
+                    <a href="#" class="current">2018</a>
+                    <a href="/2017">2017</a>
+                </div>
+            </div>
+        </div>
+    </nav>
     <div id="content">
         <div id="initial-text">
             <div class="enable-js">

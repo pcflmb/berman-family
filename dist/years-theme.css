@@ -1,0 +1,384 @@
+/* ==========================================================================
+   BERMAN.FAMILY — FESTIVE ARCHIVE THEMES (2020 – 2025)
+   Consistent album layout with distinct, tasteful seasonal palettes per year.
+   ========================================================================== */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+:root {
+  --yr-nav-1: #1b3a2e;
+  --yr-nav-2: #244c3c;
+  --yr-accent: #1e4637;
+  --yr-accent-hover: #143025;
+  --yr-gold: #b8893c;
+  --yr-gold-soft: rgba(184, 137, 60, 0.38);
+  --yr-hero-bg: #faf6ef;
+  --yr-hero-glow: rgba(184, 137, 60, 0.12);
+  --yr-album-bg: #f3ece0;
+  --yr-card-bg: #fffdf9;
+  --yr-card-border: #e5dac9;
+  --yr-ink: #1e322a;
+  --yr-muted: #665e54;
+  --yr-footer-bg: #efe7d9;
+}
+
+/* 2025: Evergreen Spruce & Champagne Gold */
+body[data-year="2025"] {
+  --yr-nav-1: #19372c;
+  --yr-nav-2: #254f3f;
+  --yr-accent: #1d4737;
+  --yr-accent-hover: #133125;
+  --yr-gold: #b88a42;
+  --yr-gold-soft: rgba(184, 138, 66, 0.42);
+  --yr-hero-bg: #faf6ef;
+  --yr-hero-glow: rgba(184, 138, 66, 0.14);
+  --yr-album-bg: #f3ece0;
+  --yr-card-bg: #fffdf9;
+  --yr-card-border: #e4d9c7;
+  --yr-ink: #1c352b;
+  --yr-muted: #655e55;
+  --yr-footer-bg: #ede5d6;
+}
+
+/* 2024: Winter Cranberry & Snowfall Ivory */
+body[data-year="2024"] {
+  --yr-nav-1: #6b1d2a;
+  --yr-nav-2: #8a293a;
+  --yr-accent: #7f2232;
+  --yr-accent-hover: #5e1723;
+  --yr-gold: #c29248;
+  --yr-gold-soft: rgba(194, 146, 72, 0.45);
+  --yr-hero-bg: #fdf7f6;
+  --yr-hero-glow: rgba(138, 41, 58, 0.09);
+  --yr-album-bg: #f6ecea;
+  --yr-card-bg: #fffdfc;
+  --yr-card-border: #e8d5d2;
+  --yr-ink: #4a1922;
+  --yr-muted: #6d595c;
+  --yr-footer-bg: #f0e2df;
+}
+
+/* 2023: Fireside Cedar & Spiced Cider */
+body[data-year="2023"] {
+  --yr-nav-1: #4d261e;
+  --yr-nav-2: #6b362b;
+  --yr-accent: #8f4824;
+  --yr-accent-hover: #6e3518;
+  --yr-gold: #c4843d;
+  --yr-gold-soft: rgba(196, 132, 61, 0.45);
+  --yr-hero-bg: #fbf6f0;
+  --yr-hero-glow: rgba(196, 132, 61, 0.13);
+  --yr-album-bg: #f3e8dc;
+  --yr-card-bg: #fffdf9;
+  --yr-card-border: #e4d3c1;
+  --yr-ink: #43221b;
+  --yr-muted: #6e5c52;
+  --yr-footer-bg: #ecdfd0;
+}
+
+/* 2022: Starry Winter Night & Silver Frost */
+body[data-year="2022"] {
+  --yr-nav-1: #162844;
+  --yr-nav-2: #233e66;
+  --yr-accent: #224470;
+  --yr-accent-hover: #152b4a;
+  --yr-gold: #c2a05a;
+  --yr-gold-soft: rgba(194, 160, 90, 0.45);
+  --yr-hero-bg: #f5f8fc;
+  --yr-hero-glow: rgba(35, 62, 102, 0.09);
+  --yr-album-bg: #eaf0f7;
+  --yr-card-bg: #ffffff;
+  --yr-card-border: #d5dfec;
+  --yr-ink: #182b47;
+  --yr-muted: #586578;
+  --yr-footer-bg: #e2eaf4;
+}
+
+/* 2021: Frosted Pine Teal & Winter Gold */
+body[data-year="2021"] {
+  --yr-nav-1: #143b42;
+  --yr-nav-2: #1f545e;
+  --yr-accent: #1d5963;
+  --yr-accent-hover: #133e45;
+  --yr-gold: #bc9652;
+  --yr-gold-soft: rgba(188, 150, 82, 0.45);
+  --yr-hero-bg: #f3f9fa;
+  --yr-hero-glow: rgba(31, 84, 94, 0.1);
+  --yr-album-bg: #e7f1f3;
+  --yr-card-bg: #fcffff;
+  --yr-card-border: #cfe0e3;
+  --yr-ink: #153b42;
+  --yr-muted: #54696d;
+  --yr-footer-bg: #dfecee;
+}
+
+/* 2020: Mulled Plum & Candlelight Gold */
+body[data-year="2020"] {
+  --yr-nav-1: #3d1d35;
+  --yr-nav-2: #572b4c;
+  --yr-accent: #5e2c52;
+  --yr-accent-hover: #421d39;
+  --yr-gold: #c19248;
+  --yr-gold-soft: rgba(193, 146, 72, 0.45);
+  --yr-hero-bg: #faf5f9;
+  --yr-hero-glow: rgba(87, 43, 76, 0.1);
+  --yr-album-bg: #f2e9f0;
+  --yr-card-bg: #fffdfe;
+  --yr-card-border: #e3d3df;
+  --yr-ink: #381a31;
+  --yr-muted: #695765;
+  --yr-footer-bg: #ebe0e8;
+}
+
+/* Base Typography & Canvas */
+body[data-year] {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--yr-hero-bg);
+  color: var(--yr-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Festive Header & Navigation */
+body[data-year] header .navbar.bg-dark {
+  background: linear-gradient(120deg, var(--yr-nav-1) 0%, var(--yr-nav-2) 100%) !important;
+  border-bottom: 2px solid var(--yr-gold-soft);
+  padding-top: 0.72rem;
+  padding-bottom: 0.72rem;
+  box-shadow: 0 4px 18px rgba(15, 20, 25, 0.14) !important;
+}
+
+body[data-year] .navbar-brand {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.48rem;
+  letter-spacing: 0.015em;
+  color: #fffdf9 !important;
+}
+
+body[data-year] .navbar-brand svg {
+  color: var(--yr-gold);
+}
+
+body[data-year] header .navbar span > a.text-white,
+body[data-year] header .hover-dropdown > span.text-white {
+  display: inline-block;
+  padding: 0.32rem 0.72rem !important;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: rgba(255, 253, 249, 0.88) !important;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+body[data-year] header .navbar span > a.text-white:hover,
+body[data-year] header .hover-dropdown:hover > span.text-white {
+  background: rgba(255, 253, 249, 0.16);
+  color: #fffdf9 !important;
+}
+
+body[data-year] header .navbar span > a[href="#"] {
+  background: rgba(255, 253, 249, 0.22);
+  color: #fffdf9 !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 253, 249, 0.28);
+}
+
+body[data-year] .hover-dropdown {
+  cursor: pointer;
+}
+
+body[data-year] .hover-dropdown > div {
+  background: var(--yr-nav-1) !important;
+  border: 1px solid var(--yr-gold-soft);
+  border-radius: 12px;
+  padding: 8px !important;
+  z-index: 1050;
+  left: auto !important;
+  right: 0;
+  width: 12.5rem !important;
+  box-shadow: 0 14px 32px rgba(10, 14, 18, 0.32) !important;
+}
+
+body[data-year] .hover-dropdown > div > a {
+  border-radius: 7px;
+  padding: 6px 12px !important;
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: rgba(255, 253, 249, 0.88) !important;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+body[data-year] .hover-dropdown > div > a:hover,
+body[data-year] .hover-dropdown > div > a[href="#"] {
+  background: rgba(255, 253, 249, 0.15);
+  color: #fffdf9 !important;
+}
+
+/* Festive Hero Section */
+body[data-year] main > section {
+  position: relative;
+  max-width: 100%;
+  background:
+    radial-gradient(860px 360px at 50% 0%, var(--yr-hero-glow), transparent 72%),
+    var(--yr-hero-bg) !important;
+  padding-top: 3.4rem !important;
+  padding-bottom: 3rem !important;
+}
+
+body[data-year] main > section .row {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+}
+
+body[data-year] main > section h1 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600 !important;
+  font-size: clamp(2.25rem, 4.4vw, 3.25rem);
+  color: var(--yr-ink);
+  letter-spacing: -0.01em;
+  line-height: 1.12;
+  margin-bottom: 0.65rem;
+}
+
+body[data-year] main > section h1::after {
+  content: "✦";
+  display: block;
+  width: 96px;
+  margin: 0.65rem auto 0.25rem;
+  font-size: 0.85rem;
+  line-height: 1;
+  color: var(--yr-gold);
+  letter-spacing: 0.25em;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--yr-gold-soft) 32%,
+    transparent 44%,
+    transparent 56%,
+    var(--yr-gold-soft) 68%,
+    transparent 100%
+  );
+  background-size: 100% 1px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+body[data-year] main > section .lead.text-muted {
+  color: var(--yr-muted) !important;
+  font-size: 1.04rem;
+  line-height: 1.65;
+}
+
+/* Album Grid & Cards */
+body[data-year] .album.bg-light {
+  background-color: var(--yr-album-bg) !important;
+  border-top: 1px solid var(--yr-card-border);
+  border-bottom: 1px solid var(--yr-card-border);
+  padding-top: 3.25rem !important;
+  padding-bottom: 4rem !important;
+}
+
+body[data-year] .album .card {
+  background-color: var(--yr-card-bg);
+  border: 1px solid var(--yr-card-border);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(20, 24, 28, 0.06) !important;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+}
+
+body[data-year] .album .card:hover {
+  transform: translateY(-4px);
+  border-color: var(--yr-gold-soft);
+  box-shadow: 0 16px 34px rgba(20, 24, 28, 0.11) !important;
+}
+
+body[data-year] .card-img-cover-225 {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body[data-year] .album .card:hover .card-img-cover-225 {
+  transform: scale(1.03);
+}
+
+body[data-year] .album .card-body {
+  padding: 1.15rem 1.25rem 1.2rem;
+}
+
+body[data-year] .album .card-text {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.38rem;
+  font-weight: 600;
+  color: var(--yr-ink);
+  line-height: 1.2;
+  margin-bottom: 0.9rem;
+}
+
+body[data-year] .album .card .d-flex {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+body[data-year] .album .card .btn-outline-secondary {
+  color: var(--yr-accent);
+  border-color: var(--yr-accent);
+  border-radius: 999px;
+  padding: 0.28rem 0.85rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+body[data-year] .album .card .btn-outline-secondary:hover {
+  background-color: var(--yr-accent);
+  border-color: var(--yr-accent);
+  color: #fffdf9;
+}
+
+body[data-year] .album .card small.text-muted {
+  color: var(--yr-muted) !important;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+/* Donations 2020 Featurette Polish */
+body[data-year] .featurette-heading {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+  color: var(--yr-ink);
+}
+
+body[data-year] .featurette-divider {
+  border-color: var(--yr-card-border);
+  opacity: 0.9;
+}
+
+/* Festive Footer */
+body[data-year] footer {
+  background-color: var(--yr-footer-bg);
+  color: var(--yr-muted) !important;
+}
+
+body[data-year] footer a {
+  color: var(--yr-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+body[data-year] footer a:hover {
+  color: var(--yr-accent-hover);
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  body[data-year] header .navbar .container {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  body[data-year] header .navbar span > a.text-white,
+  body[data-year] header .hover-dropdown > span.text-white {
+    padding: 0.25rem 0.5rem !important;
+    font-size: 0.82rem;
+  }
+}
